@@ -1,0 +1,14 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="764.65" height="1148.75" viewBox="0 0 764.65 1148.75" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="Shadows/Full/1">
+<g id="Rectangle" opacity="0.25" filter="url(#filter0_f_0_719)">
+<path d="M132.884 132.884H631.765V1015.86H132.884V132.884Z" fill-rule="evenodd" clip-rule="evenodd" fill="black"/>
+</g>
+</g>
+<defs>
+<filter id="filter0_f_0_719" x="-3.8147e-06" y="0" width="764.65" height="1148.75" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feBlend mode="normal" in="SourceGraphic" in2="BackgroundImageFix" result="shape"/>
+<feGaussianBlur stdDeviation="66.4422" result="effect1_foregroundBlur_0_719"/>
+</filter>
+</defs>
+</svg>

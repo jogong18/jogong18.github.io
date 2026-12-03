@@ -1,0 +1,23 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="4.40492" height="110.596" viewBox="0 0 4.40492 110.596" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="Side Button">
+<path id="Rectangle 9" d="M0.0319416 9.04482L0.0503471 8.4416C0.185466 5.20072 0.888745 8.01086e-05 0.888745 8.01086e-05H2.2021C3.42471 8.01086e-05 4.41093 0.989969 4.40489 2.20927L3.87907 108.387C3.87303 109.607 2.88766 110.596 1.66692 110.596L0.528756 110.596C0.470602 110.578 0.205019 110.264 0.0342136 106.109L0 31.6944C0.00111966 19.6076 0.00968054 10.5114 0.0319416 9.04482V9.04482Z" fill-rule="evenodd" clip-rule="evenodd" fill="url(#paint0_linear_0_559)"/>
+<mask id="mask0_0_559" style="mask-type:luminance" maskUnits="userSpaceOnUse" x="0" y="0" width="5" height="111">
+<path id="Rectangle 9_2" d="M0.0319416 9.04482L0.0503471 8.4416C0.185466 5.20072 0.888745 8.01086e-05 0.888745 8.01086e-05H2.2021C3.42471 8.01086e-05 4.41093 0.989969 4.40489 2.20927L3.87907 108.387C3.87303 109.607 2.88766 110.596 1.66692 110.596L0.528756 110.596C0.470602 110.578 0.205019 110.264 0.0342136 106.109L0 31.6944C0.00111966 19.6076 0.00968054 10.5114 0.0319416 9.04482V9.04482Z" fill-rule="evenodd" clip-rule="evenodd" fill="white"/>
+</mask>
+<g mask="url(#mask0_0_559)">
+<path id="Rectangle 10" d="M5.811 -0.745196C5.811 -0.745196 3.39871 -2.57128 3.39871 8.38817C3.39871 64.8795 3.39871 100.651 3.39871 100.47C3.39871 109.442 4.44606 110.673 4.85718 111.172L6.05893 108.809C4.5398 106.569 4.29186 103.838 4.29186 99.5778C4.29186 96.1282 4.29186 15.2734 4.29186 12.6483C4.29186 7.56769 5.39031 2.6383 5.811 2.65983V-0.745196Z" fill-rule="evenodd" clip-rule="evenodd" fill="#A99F80"/>
+</g>
+</g>
+<defs>
+<linearGradient id="paint0_linear_0_559" x1="0.0583917" y1="1.34249" x2="0.0583917" y2="109.006" gradientUnits="userSpaceOnUse">
+<stop stop-color="#514D46"/>
+<stop offset="0.014816" stop-color="#EFE2C0"/>
+<stop offset="0.0329131" stop-color="#887A59"/>
+<stop offset="0.0515587" stop-color="#FDF0CE"/>
+<stop offset="0.92982" stop-color="#FAECCC"/>
+<stop offset="0.957707" stop-color="#584827"/>
+<stop offset="0.979319" stop-color="#DACBA8"/>
+<stop offset="1" stop-color="#59564C"/>
+</linearGradient>
+</defs>
+</svg>

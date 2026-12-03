@@ -1,0 +1,23 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="42.106" height="38.4544" viewBox="0 0 42.106 38.4544" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="lightning connector">
+<path id="Rectangle" d="M7.59474 2.61203L34.8088 25.2599C36.3714 26.4975 40.7524 31.3118 41.8528 36.2647C42.0369 37.0931 41.0978 37.5428 40.4655 36.9769C39.2951 35.9294 37.7581 34.5685 36.7627 33.7427L1.62223 4.1123C0.0394024 2.85648 -0.0943701 1.80202 0.0394023 1.17687C0.499357 -0.97261 4.29427 0.00939833 7.59474 2.61203Z" fill="url(#paint0_linear_0_600)"/>
+<mask id="mask0_0_600" style="mask-type:luminance" maskUnits="userSpaceOnUse" x="0" y="0" width="42" height="38">
+<path id="Rectangle_2" d="M7.59474 2.61203L34.8088 25.2599C36.3714 26.4975 40.7524 31.3118 41.8528 36.2647C42.0369 37.0931 41.0978 37.5428 40.4655 36.9769C39.2951 35.9294 37.7581 34.5685 36.7627 33.7427L1.62223 4.1123C0.0394024 2.85648 -0.0943701 1.80202 0.0394023 1.17687C0.499357 -0.97261 4.29427 0.00939833 7.59474 2.61203Z" fill="white"/>
+</mask>
+<g mask="url(#mask0_0_600)">
+<path id="Rectangle Copy" d="M10.2704 2.2802L34.8088 23.5068C36.3714 24.7444 40.7524 29.5587 41.8528 34.5117C42.0369 35.34 41.0978 35.7897 40.4655 35.2238C39.2951 34.1764 37.7581 32.8154 36.7627 31.9897L3.37665 4.1123C1.79382 2.85648 1.66005 1.80203 1.79382 1.17688C2.25378 -0.972606 6.96996 -0.322441 10.2704 2.2802Z" fill-rule="evenodd" clip-rule="evenodd" fill="url(#paint1_linear_0_600)"/>
+</g>
+</g>
+<defs>
+<linearGradient id="paint0_linear_0_600" x1="-13.8275" y1="6.33359" x2="12.9582" y2="54.6227" gradientUnits="userSpaceOnUse">
+<stop stop-color="#FFE5CF"/>
+<stop offset="0.0396238" stop-color="#37281A"/>
+<stop offset="0.0848805" stop-color="#FFE5CF"/>
+<stop offset="1" stop-color="#7C6651"/>
+</linearGradient>
+<linearGradient id="paint1_linear_0_600" x1="-5.50588" y1="42.9636" x2="35.8943" y2="64.3107" gradientUnits="userSpaceOnUse">
+<stop stop-color="#37281A"/>
+<stop offset="1" stop-color="#100602"/>
+</linearGradient>
+</defs>
+</svg>

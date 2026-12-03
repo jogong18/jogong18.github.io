@@ -1,0 +1,664 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Porsche — Jo Gong</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Crimson+Text:ital,wght@0,400;0,600;0,700;1,400;1,600;1,700&family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400&family=Qwitcher+Grypen:wght@400;700&family=WindSong:wght@400;500&display=swap"
+      rel="stylesheet"
+    />
+  <style>
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body { margin: 0; color: #fff; background: #121313; font-family: "DM Sans", Arial, sans-serif; }
+a { text-decoration: none; }
+@font-face { font-family: "Porsche Next"; src: local("Porsche Next Regular"), local("PorscheNext-Regular"); font-weight: 400; }
+@font-face { font-family: "Porsche Next"; src: local("Porsche Next Thin"), local("PorscheNext-Thin"); font-weight: 300; }
+@font-face { font-family: "Porsche Next"; src: local("Porsche Next Bold"), local("PorscheNext-Bold"); font-weight: 700; }
+
+.case-study { container-type: inline-size; padding-block-start: 40px; }
+.case-content {
+  --u: calc(100cqw / 1920);
+  --gutter: calc(130 * var(--u));
+  --red: #d5001c;
+  position: relative;
+  isolation: isolate;
+  overflow: clip;
+  color: white;
+  font-family: "Porsche Next", "Arial Narrow", "Helvetica Neue", Arial, sans-serif;
+  font-size: calc(18 * var(--u));
+  line-height: 1.5;
+}
+.case-content :is(h1, h2, h3, p, ul, ol, figure) { margin: 0; }
+.case-content img { display: block; }
+.case-content :is(section, article, figure)[id] { scroll-margin-top: 110px; }
+.case-inner { margin-inline: var(--gutter); }
+.case-heading {
+  display: flex;
+  align-items: center;
+  gap: calc(12 * var(--u));
+  min-height: calc(46 * var(--u));
+  font-size: calc(40 * var(--u));
+  line-height: 1.02;
+  letter-spacing: calc(3.2 * var(--u));
+  text-transform: uppercase;
+}
+.case-heading strong, .project-title strong { color: var(--red); }
+.case-heading-mark { width: calc(42 * var(--u)); height: calc(42 * var(--u)); flex: none; }
+.case-heading-mark i {
+  position: absolute;
+  left: var(--x);
+  top: var(--y);
+  width: calc(6 * var(--u));
+  height: calc(6 * var(--u));
+  background: var(--red);
+  transform: rotate(45deg);
+}
+.case-heading-mark { position: relative; }
+.case-heading-mark i:is(:nth-child(1), :nth-child(5), :nth-child(8)) { background: #fff; }
+
+.project { position: relative; isolation: isolate; height: calc(995 * var(--u)); background: #121313; overflow: clip; }
+.project-copy { position: relative; z-index: 1; width: calc(560 * var(--u)); margin-left: var(--gutter); padding-top: calc(193 * var(--u)); }
+.project-title { font-size: calc(72 * var(--u)); line-height: 1.08; text-transform: uppercase; }
+.project-title strong { display: block; }
+.project-subtitle { margin-top: calc(52 * var(--u)) !important; font-size: calc(24 * var(--u)); font-weight: 300; letter-spacing: calc(6.96 * var(--u)); text-transform: uppercase; }
+.project-tags { display: flex; gap: calc(28 * var(--u)); padding: 0; list-style: none; margin-top: calc(19 * var(--u)) !important; }
+.project-tags li { border: .5px solid var(--red); border-radius: 2px; background: #d5001c66; padding: calc(3 * var(--u)) calc(11 * var(--u)); line-height: 1.02; }
+.project-description { margin-top: calc(42 * var(--u)) !important; font-weight: 300; line-height: calc(28 * var(--u)); text-align: justify; }
+.project-role { margin-top: calc(40 * var(--u)) !important; font-weight: 300; line-height: calc(28 * var(--u)); }
+.project-role b { display: block; text-transform: uppercase; }
+.connected-car { position: absolute; left: calc(616 * var(--u)); top: calc(137 * var(--u)); width: calc(1440 * var(--u)); height: calc(600 * var(--u)); object-fit: cover; mix-blend-mode: color-dodge; }
+.connected-phones { position: absolute; left: calc(731 * var(--u)); top: calc(379 * var(--u)); width: calc(1154 * var(--u)); height: calc(496 * var(--u)); object-fit: cover; }
+
+.research { position: relative; isolation: isolate; background: #191a1b; padding: calc(100 * var(--u)) 0 calc(100.32 * var(--u)); }
+.research-backdrop {
+  position: absolute;
+  z-index: -1;
+  inset: 0 0 auto;
+  height: calc(2069 * var(--u));
+  max-height: 100%;
+  overflow: hidden;
+  mask-image: linear-gradient(to bottom, #000 86%, transparent);
+}
+.research-backdrop img, .research-backdrop::after {
+  position: absolute;
+  left: calc(917 * var(--u));
+  width: calc(1521 * var(--u));
+}
+.research-backdrop img {
+  top: calc(-71.214 * var(--u));
+  height: calc(2139.572 * var(--u));
+}
+.research-backdrop::after {
+  content: "";
+  inset-block: 0;
+  background: linear-gradient(to right, #191a1b 0%, transparent 191.17%);
+}
+.research-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: calc(16 * var(--u)); margin-top: calc(60 * var(--u)); }
+.research-grid img { width: 100%; height: calc(380 * var(--u)); object-fit: cover; }
+.research-photos { margin-top: calc(60 * var(--u)) !important; }
+.research-photos img { width: 100%; height: auto; }
+.ui-redesign { height: calc(1099 * var(--u)); padding-top: calc(100 * var(--u)); position: relative; isolation: isolate; overflow: clip; background: linear-gradient(179.855deg, #191a1b 61.096%, #3d3d3d 128.98%); }
+.ui-redesign > img {
+  position: absolute;
+  z-index: -1;
+  left: calc(6.7 * var(--u));
+  top: calc(67 * var(--u));
+  width: calc(1901.55 * var(--u));
+  height: calc(1754 * var(--u));
+  clip-path: inset(5.2% 0 0);
+}
+.ui-redesign-badge {
+  --badge-unit: max(var(--u), .43px);
+  position: absolute;
+  right: max(16px, calc(40 * var(--u)));
+  bottom: max(12px, calc(32 * var(--u)));
+  width: calc(155 * var(--badge-unit));
+  height: calc(87 * var(--badge-unit));
+  overflow: hidden;
+}
+.ui-redesign-badge img {
+  position: absolute;
+  left: calc(-790 * var(--badge-unit));
+  top: 0;
+  width: calc(1901.55 * var(--badge-unit));
+  height: calc(1754 * var(--badge-unit));
+  max-width: none;
+}
+
+.sales-project { height: calc(976 * var(--u)); }
+.sales-project .project-copy { padding-top: calc(206 * var(--u)); }
+.sales-project .project-subtitle { margin-top: calc(20 * var(--u)) !important; letter-spacing: calc(12 * var(--u)); }
+.sales-project .project-description { line-height: 1.8; }
+.laptop-scene { position: absolute; inset: 0; pointer-events: none; }
+.laptop-scene > * { position: absolute; }
+.laptop-shell { left: calc(545 * var(--u)); top: calc(56 * var(--u)); width: calc(1458.527 * var(--u)); height: calc(946.981 * var(--u)); object-fit: cover; }
+.laptop-screen { left: calc(809.62 * var(--u)); top: calc(182.06 * var(--u)); width: calc(929.29 * var(--u)); height: calc(588.795 * var(--u)); object-fit: cover; mask: var(--screen-mask) calc(3.388 * var(--u)) calc(.5 * var(--u)) / calc(920.43 * var(--u)) calc(575.27 * var(--u)) no-repeat; }
+.laptop-menu { left: calc(1646 * var(--u)); top: calc(436 * var(--u)); width: calc(174 * var(--u)); height: calc(172 * var(--u)); overflow: hidden; box-shadow: 0 calc(4 * var(--u)) calc(20 * var(--u)) #0004; }
+.laptop-menu img { position: absolute; top: -4.08%; width: 100%; height: 104.1%; }
+.laptop-focus { left: calc(1421 * var(--u)); top: calc(544 * var(--u)); width: calc(174 * var(--u)); height: calc(31 * var(--u)); border: calc(1 * var(--u)) solid #2193ff; }
+.laptop-status { left: calc(1225 * var(--u)); top: calc(643 * var(--u)); width: calc(160 * var(--u)); height: calc(19 * var(--u)); background: #4a4e51; text-align: center; font-size: calc(10 * var(--u)); padding-top: calc(3 * var(--u)); }
+
+.dealer-research { padding-block: calc(100 * var(--u)) 0; }
+.dealer-layout { display: grid; grid-template-columns: calc(756 * var(--u)) calc(766 * var(--u)); justify-content: space-between; align-items: center; gap: calc(40 * var(--u)); margin-top: calc(80 * var(--u)); }
+.dealer-roles { display: grid; gap: calc(70 * var(--u)); line-height: 1.15; }
+.dealer-roles h3 { font-size: calc(24 * var(--u)); margin-bottom: calc(12 * var(--u)); line-height: 1.02; text-transform: uppercase; }
+.dealer-roles p { font-weight: 300; }
+.dealer-roles p + p { margin-top: calc(8 * var(--u)); font-weight: 700; line-height: 1.5; }
+.red-bullet { display: flex; align-items: center; gap: calc(12 * var(--u)); }
+.red-bullet::before { content: ""; width: calc(16 * var(--u)); height: calc(16 * var(--u)); border: calc(6 * var(--u)) solid var(--red); background: #fff; box-sizing: border-box; flex: none; }
+.dealer-photo { position: relative; overflow: hidden; aspect-ratio: 766 / 704; }
+.dealer-photo img { position: absolute; left: -.06%; top: 0; width: 122.71%; height: 100%; }
+
+.drd { margin-top: calc(200 * var(--u)); margin-inline: var(--gutter); display: grid; grid-template-columns: minmax(0, calc(385 * var(--u))) 1fr; gap: calc(324 * var(--u)); align-items: center; }
+.drd h3 { font-size: calc(24 * var(--u)); line-height: 1.25; margin-top: calc(80 * var(--u)); }
+.drd ul {
+  display: grid;
+  gap: calc(59.52 * var(--u));
+  padding: 0;
+  margin-top: calc(56 * var(--u));
+  list-style: none;
+  font-size: calc(24 * var(--u));
+  letter-spacing: calc(1.92 * var(--u));
+  line-height: 1.02;
+  text-transform: capitalize;
+}
+@media (min-width: 741px) {
+  .drd .red-bullet {
+    position: relative;
+    gap: calc(10 * var(--u));
+    padding-inline-start: calc(2 * var(--u));
+  }
+  .drd .red-bullet::before { transform: translateY(calc(-1.24 * var(--u))); }
+  .drd .red-bullet:first-child::after {
+    content: "";
+    position: absolute;
+    top: calc(35 * var(--u));
+    left: calc(8 * var(--u));
+    width: calc(3 * var(--u));
+    height: calc(3 * var(--u));
+    background: #d5001c4d;
+    box-shadow:
+      0 calc(7 * var(--u)) #d5001c99,
+      0 calc(14 * var(--u)) #d5001ccc,
+      0 calc(21 * var(--u)) #d5001ccc,
+      0 calc(28 * var(--u)) #d5001c99,
+      0 calc(35 * var(--u)) #d5001c4d;
+  }
+}
+.drd-art {
+  position: relative;
+  aspect-ratio: 1081 / 1080;
+  overflow: hidden;
+}
+.drd-art img { display: block; width: 100%; height: 100%; object-fit: cover; }
+
+.before { margin-top: calc(200 * var(--u)); }
+.before-layout { position: relative; display: grid; grid-template-columns: calc(757 * var(--u)) 1fr; margin-top: calc(80 * var(--u)); min-height: calc(715 * var(--u)); overflow: clip; }
+.before-images { position: relative; }
+.before-shot { position: absolute; left: calc(16 * var(--u)); border: .5px solid #ffffff80; }
+.before-shot img { width: 100%; height: 100%; object-fit: cover; }
+.before-shot-list { width: calc(1690.414 * var(--u)); height: calc(347.831 * var(--u)); top: calc(14.5 * var(--u)); }
+.before-shot-filter { width: calc(672.311 * var(--u)); height: calc(291.624 * var(--u)); top: calc(417.92 * var(--u)); }
+.before-shot-filter .image-crop { position: absolute; inset: 0; overflow: hidden; }
+.before-shot-filter img { position: absolute; top: -172.09%; height: 272.09%; }
+.before-ribbon { position: absolute; top: calc(7 * var(--u)); left: calc(-18 * var(--u)); rotate: -15deg; padding: calc(4 * var(--u)) calc(15 * var(--u)); color: #fff; background: var(--red); font-weight: 700; font-size: calc(13 * var(--u)); white-space: nowrap; }
+.before-notes { z-index: 1; margin-top: calc(15 * var(--u)); padding: calc(74 * var(--u)) calc(57 * var(--u)); background: #ffffffe6; backdrop-filter: blur(10px); color: #121313; border-radius: 2px; }
+.before-notes h3 { font-size: calc(24 * var(--u)); margin-bottom: calc(34 * var(--u)); }
+.before-notes ol { padding-left: 1.25em; display: grid; gap: calc(26 * var(--u)); font-weight: 300; line-height: 1.6; }
+
+.after { margin-top: calc(200 * var(--u)); }
+.after-rows { display: grid; gap: calc(80 * var(--u)); margin-top: calc(60 * var(--u)); }
+.after-row { display: grid; grid-template-columns: calc(1080 * var(--u)) 1fr; gap: calc(40 * var(--u)); align-items: center; min-width: 0; }
+.after-figure { position: relative; overflow: hidden; aspect-ratio: 1080 / 720; }
+.after-figure > img { width: 100%; height: 100%; object-fit: cover; }
+.after-figure.cards { aspect-ratio: 1080 / 813; }
+.after-figure.cards > img { height: 132.84%; }
+.tag-marker { display: grid; place-items: center; position: absolute; width: calc(36 * var(--u)); height: calc(36 * var(--u)); font-size: calc(20 * var(--u)); font-weight: 700; }
+.tag-marker img { position: absolute; width: calc(25 * var(--u)); height: calc(25 * var(--u)); rotate: 45deg; }
+.tag-marker span { z-index: 1; }
+.after-notes { display: grid; min-width: 0; gap: calc(52 * var(--u)); font: calc(16 * var(--u)) / 1.42 "PingFang SC", "Microsoft YaHei", sans-serif; color: #fffc; }
+.after-notes h3 { color: #fff; font-size: calc(20 * var(--u)); font-weight: 600; margin-bottom: calc(8 * var(--u)); }
+.after-notes.cards-notes { gap: calc(31 * var(--u)); }
+.annotation-demo { position: relative; margin-top: calc(12 * var(--u)); display: flex; align-items: center; gap: calc(6 * var(--u)); color: #cfd4d9; font-size: calc(14 * var(--u)); }
+.annotation-demo > span { position: relative; border: calc(2 * var(--u)) solid #6c6c6c; width: calc(300 * var(--u)); padding: calc(7 * var(--u)) calc(14 * var(--u)); }
+.annotation-demo > span img { position: absolute; top: 25%; left: 70%; height: 50%; }
+.annotation-demo > i { display: grid; place-items: center; width: calc(40 * var(--u)); height: calc(40 * var(--u)); background: #fff; border: calc(1 * var(--u)) solid #3c3c3c; }
+.annotation-demo > i + i { background: #626669; }
+.annotation-demo > i img { width: calc(24 * var(--u)); height: calc(24 * var(--u)); }
+.annotation-demo > img { position: absolute; left: calc(376 * var(--u)); top: calc(18 * var(--u)); width: calc(43.713 * var(--u)); rotate: -30deg; }
+.after-caption { margin-top: calc(20 * var(--u)) !important; font-size: calc(16 * var(--u)); }
+
+@media (max-width: 740px) {
+  .case-content { --gutter: 22px; font-size: 15px; }
+  .case-heading { font-size: 23px; min-height: 27px; gap: 8px; }
+  .case-heading-mark { width: 22px; height: 22px; transform: scale(2.5); transform-origin: top left; }
+  .case-heading-mark i { width: max(1px, calc(6 * var(--u))); height: max(1px, calc(6 * var(--u))); }
+  .project { height: auto; padding: 108px 0 30px; }
+  .project-copy, .sales-project .project-copy { width: auto; margin-inline: var(--gutter); padding-top: 0; }
+  .project-title { font-size: clamp(36px, 8vw, 56px); }
+  .project-subtitle, .sales-project .project-subtitle { margin-top: 16px !important; font-size: 13px; letter-spacing: .21em; }
+  .project-tags { margin-top: 10px !important; gap: 8px; }
+  .project-tags li { padding: 4px 7px; font-size: 12px; }
+  .project-description, .project-role { line-height: 1.45; margin-top: 16px !important; text-align: start; }
+  .connected-car { top: auto; left: 18%; bottom: 6%; width: 85%; height: auto; }
+  .connected-phones { position: relative; inset: auto; margin: 20px auto 0; width: min(88%, 500px); height: auto; }
+  .research { padding-block: 24px 30px; }
+  .research-grid { margin-top: 16px; gap: 5px; }
+  .research-photos { margin-top: 10px !important; }
+  .ui-redesign { height: calc(calc(1099 * var(--u)) + 26px); padding-top: 14px; }
+  .ui-redesign > img { top: 35px; }
+  .sales-project { padding: 35px 0 0; }
+  .laptop-scene { position: relative; inset: auto; left: calc(-465 * var(--u)); height: calc(1185 * var(--u)); margin-top: 16px; scale: 1.18; transform-origin: top left; }
+  .dealer-research { padding-top: 24px; }
+  .dealer-layout, .drd, .before-layout, .after-row { grid-template-columns: minmax(0, 1fr); gap: 16px; }
+  .dealer-layout { margin-top: 20px; }
+  .dealer-roles { gap: 20px; }
+  .dealer-roles h3, .drd h3, .before-notes h3 { font-size: 16px; margin-bottom: 6px; }
+  .red-bullet::before { width: 9px; height: 9px; border-width: 3px; }
+  .dealer-photo { width: min(100%, 480px); }
+  .drd, .before, .after { margin-top: 38px; }
+  .drd { margin-inline: var(--gutter); }
+  .drd h3 { margin-top: 14px; }
+  .drd ul { font-size: 14px; line-height: 1.25; gap: 8px; margin-top: 10px; }
+  .drd-art { height: auto; aspect-ratio: 1081 / 1080; }
+  .before-layout { margin-top: 16px; }
+  .before-images { height: calc(720 * var(--u)); }
+  .before-shot-list { width: calc(100% - calc(16 * var(--u))); }
+  .before-ribbon { font-size: 8px; }
+  .before-notes { padding: 16px; margin-top: 0; }
+  .before-notes ol { gap: 10px; }
+  .after-rows { gap: 22px; margin-top: 16px; }
+  .after-notes, .after-notes.cards-notes { gap: 12px; font-size: 13px; }
+  .after-notes h3 { font-size: 14px; margin-bottom: 4px; }
+  .annotation-demo { font-size: 10px; }
+  .annotation-demo > span { width: auto; }
+  .after-caption { font-size: 12px; }
+}
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+.case-content { --screen-mask: url("data:image/svg+xml;base64,PHN2ZyBwcmVzZXJ2ZUFzcGVjdFJhdGlvPSJub25lIiBvdmVyZmxvdz0idmlzaWJsZSIgc3R5bGU9ImRpc3BsYXk6IGJsb2NrOyIgd2lkdGg9IjkyMC40MyIgaGVpZ2h0PSI1NzUuMjY5IiB2aWV3Qm94PSIwIDAgOTIwLjQzIDU3NS4yNjkiIGZpbGw9Im5vbmUiIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyI+CjxyZWN0IGlkPSJSZWN0YW5nbGUgMTMiIHdpZHRoPSI5MjAuNDMiIGhlaWdodD0iNTc1LjI2OSIgZmlsbD0iI0M0QzRDNCIvPgo8L3N2Zz4K"); }
+
+      .atelier-header{position:absolute;z-index:100;top:38px;left:50%;transform:translateX(-50%);width:min(540px,calc(100% - 40px));min-height:60px;display:flex;align-items:center;justify-content:space-between;gap:28px;padding:12px 30px;border:1px solid #ffffff1c;border-radius:999px;background:#ffffff09;backdrop-filter:blur(20px);color:#f4ecdd}
+      .atelier-signature{font-family:WindSong,cursive;font-size:30px;line-height:1;white-space:nowrap}
+      .atelier-header nav{display:flex;align-items:center;justify-content:center;gap:28px;font-size:12px}
+      .atelier-header nav a{color:#e5dfd4;transition:color .2s}.atelier-header nav a:hover{color:white}
+
+body { --nav-top: 38px; padding-block-start: var(--nav-top); }
+.atelier-header {
+  position: sticky;
+  top: var(--nav-top);
+  left: auto;
+  transform: none;
+  margin-inline: auto;
+}
+#section-31 { padding-block-start: 80px; }
+#section-31 .project-copy { padding-top: 0; }
+@media (min-width: 741px) {
+  #section-31 { height: calc(858 * var(--u)); }
+  .connected-car { top: 0; }
+  .connected-phones { top: calc(186 * var(--u)); }
+}
+.atelier-header a { color: #f4ecdd; }
+.atelier-header a:focus-visible { outline: 2px solid #e4c99a; outline-offset: 4px; }
+@media (max-width: 900px) { body { --nav-top: 24px; } }
+@media (max-width: 480px) {
+  .atelier-header { gap: 16px; padding: 14px 20px; }
+  .atelier-signature { font-size: 25px; }
+  .atelier-header nav { gap: 15px; font-size: 11px; }
+}
+@media (max-width: 360px) {
+  .atelier-header { gap: 10px; padding-inline: 12px; }
+  .atelier-signature { font-size: 20px; }
+  .atelier-header nav { gap: 10px; }
+}
+.case-end {
+  position: relative;
+  margin-block-start: clamp(-64px, -4vw, -12px);
+  padding: 0 24px 28px;
+  text-align: center;
+  font-family: "DM Sans", Arial, sans-serif;
+  line-height: normal;
+}
+.case-end a { display: inline-flex; align-items: center; gap: 12px; color: #f4ecdd; border: 1px solid #ffffff40; border-radius: 99px; padding: 14px 24px; font-size: 14px; }
+.case-end a:hover { background: #ffffff10; }
+.case-end a:focus-visible { outline: 2px solid #fff; outline-offset: 4px; }
+.figma-footer{background:#0a0a0a;color:#fff;padding:80px 80px 40px;font-family:'DM Sans',Arial,sans-serif}
+.footer-columns{display:flex;align-items:flex-start;justify-content:space-between;gap:64px}.footer-brand{width:400px;max-width:100%;display:flex;flex-direction:column;gap:24px}.footer-brand p{margin:0;font-size:14px;line-height:1.5;color:#ffffff8c}.footer-brand .footer-signature{font-family:WindSong,cursive;font-size:48px;line-height:48px;color:#fff}
+.footer-links{display:flex;gap:80px}.footer-links>nav,.footer-links>div{display:flex;flex-direction:column;align-items:flex-start;gap:16px}.footer-links h2{font-size:13px;font-weight:700;text-transform:uppercase;margin:0;line-height:normal}.footer-links a,.footer-links span{font-size:14px;line-height:normal;color:#ffffff8c;text-decoration:none}.footer-links a:hover{color:white}.figma-footer a:focus-visible{outline:2px solid #f5f3ed;outline-offset:5px}
+.footer-bottom{margin-top:64px;padding-top:24px;border-top:1px solid #ffffff1a;display:flex;justify-content:space-between;align-items:flex-start;gap:24px;font-size:12px;line-height:normal;color:#ffffff8c}.footer-bottom p{margin:0}.footer-bottom>div{display:flex;gap:24px}
+
+@media(max-width:760px){.figma-footer{padding:56px 24px 32px}.footer-columns{flex-direction:column;gap:40px}.footer-links{gap:64px}.footer-bottom{flex-direction:column;gap:20px;margin-top:48px}.footer-brand .footer-signature{font-size:42px}}
+
+  
+.final-ui {
+  position: relative;
+  margin-top: calc(84 * var(--u));
+  overflow: clip;
+  background: linear-gradient(30.5055deg, #5c656fe6 7.0643%, #2c2c2c00 53.272%), #121313;
+}
+.final-ui-header {
+  position: absolute;
+  z-index: 1;
+  top: calc(117 * var(--u));
+  left: var(--gutter);
+}
+.final-ui-art {
+  position: relative;
+  aspect-ratio: 1920 / 1317;
+  overflow: clip;
+}
+.final-ui-laptop, .final-ui-phone {
+  position: absolute;
+  object-fit: cover;
+}
+.final-ui-laptop {
+  left: calc(469 * var(--u));
+  top: calc(104 * var(--u));
+  width: calc(1526 * var(--u));
+  height: calc(1145 * var(--u));
+  filter: brightness(.916);
+}
+.final-ui-phone {
+  left: calc(18 * var(--u));
+  top: calc(701.78 * var(--u));
+  width: calc(946.867 * var(--u));
+  height: calc(703.367 * var(--u));
+  transform-origin: top left;
+  rotate: -18.90485deg;
+  filter: contrast(.822);
+}
+@media (max-width: 740px) {
+  .final-ui { margin-top: 32px; }
+  .final-ui-header { top: max(16px, calc(117 * var(--u))); }
+  .final-ui-header .case-heading { font-size: clamp(16px, 4.9vw, 23px); }
+}
+</style>
+<style id="case-tabs-css">
+    .case-tabs{position:fixed;z-index:95;top:49px;right:110px;display:flex;align-items:center;gap:2px;padding:4px;border:1px solid #ffffff1c;border-radius:999px;background:rgba(255,255,255,.035);backdrop-filter:blur(20px);-webkit-backdrop-filter:blur(20px);font:12px/1 "DM Sans",Arial,sans-serif;white-space:nowrap}
+    .case-tabs a{color:#e5dfd4;text-decoration:none;padding:8px 14px;border-radius:999px;transition:background .2s,color .2s}
+    .case-tabs a:hover{color:#fff;background:#ffffff12}
+    .case-tabs a[aria-current="page"]{color:#fff;background:rgba(255,255,255,.12)}
+    .case-tabs a:focus-visible{outline:2px solid #9fd2ff;outline-offset:3px}
+    @media(max-width:1339px){.case-tabs{right:24px}}
+    @media(max-width:1180px){.case-tabs{top:108px}}
+    @media(max-width:760px){.case-tabs{top:94px;right:20px;padding:3px;gap:0}.case-tabs a{padding:7px 10px;font-size:11px}}
+    </style>
+<style>
+a.nav-disabled{pointer-events:none;cursor:not-allowed;opacity:.4;text-decoration:none}
+</style>
+</head>
+<body>
+<header class="atelier-header">
+      <a class="atelier-signature" href="./portfolio.html" aria-label="Jo Gong home">Jo Gong</a>
+      <nav aria-label="Main navigation"><a href="./portfolio.html">Home</a><a href="./bmw.html">Work</a><a class="nav-disabled" aria-disabled="true" tabindex="-1">AIGC</a><a href="./about.html">About</a></nav>
+    </header>
+<nav class="case-tabs" aria-label="Company case studies"><a href="./bmw.html">BMW</a><a href="./porsche.html" aria-current="page">Porsche</a><a href="./standard-chartered.html">SC</a><a href="./gate.html">Gate</a></nav>
+
+
+<main class="case-study" aria-label="Porsche case study">
+  <div class="case-content">
+    <section class="project" id="section-31" aria-labelledby="connected-title">
+      <img class="connected-car" alt="" fetchpriority="high" decoding="async"
+           src="./assets/porsche/image-ab9ac6676b.jpg">
+      <div class="project-copy">
+        <h1 class="project-title" id="connected-title">Porsche <strong>Connected App</strong></h1>
+        <p class="project-subtitle">Smart mobility</p>
+        <ul class="project-tags"><li>To C</li><li>PC &amp; Mobile</li></ul>
+        <p class="project-description">Porsche connected app is a mobile APP targeting to solely to Porsche car owners, which connect them to multiple exclusive services such as car renting, charging, valet service, etc.,</p>
+        <p class="project-role"><b>My Role：</b>Design Management, User Research, Design System, UX Documents, Prototype, UI</p>
+      </div>
+      <img class="connected-phones" alt="Four screens from the Porsche Connected App" fetchpriority="high" decoding="async"
+           src="./assets/porsche/four-screens-from-the-porsche-connected-app-ac71577fb4.png">
+    </section>
+
+    <section class="research" id="section-32">
+      <div class="research-backdrop" aria-hidden="true"><img alt="" loading="lazy" decoding="async"
+           src="./assets/porsche/image-114a7edb2d.png"></div>
+      <div class="case-inner">
+        <h2 class="case-heading"><span class="case-heading-mark" aria-hidden="true"><i style="--x: calc(0 * var(--u)); --y: calc(17 * var(--u))"></i><i style="--x: calc(9 * var(--u)); --y: calc(25 * var(--u))"></i><i style="--x: calc(18 * var(--u)); --y: calc(17 * var(--u))"></i><i style="--x: calc(27 * var(--u)); --y: calc(8 * var(--u))"></i><i style="--x: calc(18 * var(--u)); --y: calc(34 * var(--u))"></i><i style="--x: calc(27 * var(--u)); --y: calc(25 * var(--u))"></i><i style="--x: calc(36 * var(--u)); --y: calc(17 * var(--u))"></i><i style="--x: calc(9 * var(--u)); --y: calc(8 * var(--u))"></i><i style="--x: calc(18 * var(--u)); --y: calc(0 * var(--u))"></i></span><span>User analysis</span></h2>
+        <div class="research-grid">
+          <img alt="Research board with survey findings" loading="lazy" decoding="async"
+           src="./assets/porsche/research-board-with-survey-findings-a6419299a7.png">
+          <img alt="Research board with service scenarios" loading="lazy" decoding="async"
+           src="./assets/porsche/research-board-with-service-scenarios-ceffdaae03.png">
+          <img alt="Research board with user journey analysis" loading="lazy" decoding="async"
+           src="./assets/porsche/research-board-with-user-journey-analysis-ab3ab97e64.png">
+          <img alt="Research board with opportunities by touchpoint" loading="lazy" decoding="async"
+           src="./assets/porsche/research-board-with-opportunities-by-touchpoint-1a3404bee7.png">
+        </div>
+        <figure class="research-photos" id="section-33">
+          <img alt="Impressions of the Porsche Connected App user research setup" loading="lazy" decoding="async"
+           src="./assets/porsche/impressions-of-the-porsche-connected-app-user-research-s-c43ff2e4ce.png">
+        </figure>
+      </div>
+    </section>
+
+    <section class="ui-redesign" id="section-34">
+      <div class="case-inner"><h2 class="case-heading"><span class="case-heading-mark" aria-hidden="true"><i style="--x: calc(0 * var(--u)); --y: calc(17 * var(--u))"></i><i style="--x: calc(9 * var(--u)); --y: calc(25 * var(--u))"></i><i style="--x: calc(18 * var(--u)); --y: calc(17 * var(--u))"></i><i style="--x: calc(27 * var(--u)); --y: calc(8 * var(--u))"></i><i style="--x: calc(18 * var(--u)); --y: calc(34 * var(--u))"></i><i style="--x: calc(27 * var(--u)); --y: calc(25 * var(--u))"></i><i style="--x: calc(36 * var(--u)); --y: calc(17 * var(--u))"></i><i style="--x: calc(9 * var(--u)); --y: calc(8 * var(--u))"></i><i style="--x: calc(18 * var(--u)); --y: calc(0 * var(--u))"></i></span><span>Redesign - <strong>UI</strong></span></h2></div>
+      <img alt="Porsche Connected App screen flows and UI system" loading="lazy" decoding="async"
+           src="./assets/porsche/porsche-connected-app-screen-flows-and-ui-system-d8a57382f2.png">
+      <div class="ui-redesign-badge">
+        <img alt="Porsche crest, Ice Rental User Journey" loading="lazy" decoding="async"
+             src="./assets/porsche/porsche-connected-app-screen-flows-and-ui-system-d8a57382f2.png">
+      </div>
+    </section>
+
+    <section class="project sales-project" id="section-35" aria-labelledby="sales-title">
+      <div class="project-copy">
+        <h2 class="project-title" id="sales-title">Porsche <strong>One Sales</strong></h2>
+        <p class="project-subtitle">Dealer Sales Solution</p>
+        <ul class="project-tags"><li>To B</li><li>SaaS</li><li>PC &amp; Mobile</li></ul>
+        <p class="project-description">POS is a SaaS retail solution for Porsche’s <strong>115</strong> dealers, intergrated a bunch of copmlex system such as DCC, C@P, DMS ,etc. It will bring significant value to sales in their daily work. It can help the sales consultants, managers and sales coordinators engage to customers and enbrace collaboration in-store. Over 75% of sales documents will gradually become paperless.</p>
+        <p class="project-role"><b>My Role：</b>Design Management, User Research, Design System, UX Documents, Prototype, UI</p>
+      </div>
+      <div class="laptop-scene" role="img" aria-label="Porsche One Sales test-drive screen on a laptop">
+        <img class="laptop-shell" alt="" loading="lazy" decoding="async"
+           src="./assets/porsche/image-f69e15cfee.png">
+        <img class="laptop-screen" alt="" loading="lazy" decoding="async"
+           src="./assets/porsche/image-7a670aef6b.png">
+        <span class="laptop-menu"><img alt="" loading="lazy" decoding="async"
+           src="./assets/porsche/image-6a7ed977ea.png"></span>
+        <span class="laptop-focus"></span>
+        <span class="laptop-status" lang="zh-Hans">正在进行线下签署流程</span>
+      </div>
+    </section>
+
+    <section class="case-inner dealer-research" id="section-36">
+      <h2 class="case-heading"><span class="case-heading-mark" aria-hidden="true"><i style="--x: calc(0 * var(--u)); --y: calc(17 * var(--u))"></i><i style="--x: calc(9 * var(--u)); --y: calc(25 * var(--u))"></i><i style="--x: calc(18 * var(--u)); --y: calc(17 * var(--u))"></i><i style="--x: calc(27 * var(--u)); --y: calc(8 * var(--u))"></i><i style="--x: calc(18 * var(--u)); --y: calc(34 * var(--u))"></i><i style="--x: calc(27 * var(--u)); --y: calc(25 * var(--u))"></i><i style="--x: calc(36 * var(--u)); --y: calc(17 * var(--u))"></i><i style="--x: calc(9 * var(--u)); --y: calc(8 * var(--u))"></i><i style="--x: calc(18 * var(--u)); --y: calc(0 * var(--u))"></i></span><span>User analysis</span></h2>
+      <div class="dealer-layout">
+        <div class="dealer-roles">
+          <div><h3 class="red-bullet">SaleS consultant</h3><p>Working requirments -Responsible to meet all kinds of potential customers, from introduction to vehicle purchasing,and follow up the business opportunities.</p><p>Scenario -In Porsche dealer, chat with the client face-to-face, or by wechat. Accompany the potential customers to have a test drive experience.</p></div>
+          <div><h3 class="red-bullet">SaleS Coordinator</h3><p>Working requirments -Responsible for tracking all aspects of vehicle service from stock to vehicle delivery, and responsible for updating the vehicle documents,such as contracts, vehicle delivery files,etc.</p><p>Scenario -Maintain the stock, file a document.</p></div>
+          <div><h3 class="red-bullet">manager</h3><p>Working requirments -Need to check the pre-sale and after-sale business situation of the store, collect daily/weekly reports and supervise the store. Make approval for vehicle reservation, discount, contract applications.</p><p>Scenario -Check situation or make an approvement anytime and anywhere.</p></div>
+          <div><h3>PAINPOINTS</h3><p>Complex privileges and roles in process | High learning curve | High training costs</p></div>
+        </div>
+        <figure class="dealer-photo"><img alt="Dealer research session with wireframes on the table" loading="lazy" decoding="async"
+           src="./assets/porsche/dealer-research-session-with-wireframes-on-the-table-73ba45f498.png"></figure>
+      </div>
+    </section>
+
+    <section class="drd" id="section-37">
+      <div>
+        <h2 class="case-heading"><span class="case-heading-mark" aria-hidden="true"><i style="--x: calc(0 * var(--u)); --y: calc(17 * var(--u))"></i><i style="--x: calc(9 * var(--u)); --y: calc(25 * var(--u))"></i><i style="--x: calc(18 * var(--u)); --y: calc(17 * var(--u))"></i><i style="--x: calc(27 * var(--u)); --y: calc(8 * var(--u))"></i><i style="--x: calc(18 * var(--u)); --y: calc(34 * var(--u))"></i><i style="--x: calc(27 * var(--u)); --y: calc(25 * var(--u))"></i><i style="--x: calc(36 * var(--u)); --y: calc(17 * var(--u))"></i><i style="--x: calc(9 * var(--u)); --y: calc(8 * var(--u))"></i><i style="--x: calc(18 * var(--u)); --y: calc(0 * var(--u))"></i></span><span>DRD</span></h2>
+        <h3>The Design Requirement Drawing (DRD) of the features:</h3>
+        <ul><li class="red-bullet">Mobile Approval</li><li class="red-bullet">Test Drive &amp; CRM management</li><li class="red-bullet">Stock &amp; Vehicle reserve</li><li class="red-bullet">Documents Achive</li><li class="red-bullet">Financial Calculator</li><li class="red-bullet">Backend office</li></ul>
+      </div>
+      <figure class="drd-art" role="img" aria-label="Layered design requirement drawings for Porsche One Sales">
+        <img alt="" loading="lazy" decoding="async" src="./assets/porsche/image-b609c0957a.png">
+      </figure>
+    </section>
+
+    <section class="case-inner before" id="section-38">
+      <h2 class="case-heading"><span class="case-heading-mark" aria-hidden="true"><i style="--x: calc(0 * var(--u)); --y: calc(17 * var(--u))"></i><i style="--x: calc(9 * var(--u)); --y: calc(25 * var(--u))"></i><i style="--x: calc(18 * var(--u)); --y: calc(17 * var(--u))"></i><i style="--x: calc(27 * var(--u)); --y: calc(8 * var(--u))"></i><i style="--x: calc(18 * var(--u)); --y: calc(34 * var(--u))"></i><i style="--x: calc(27 * var(--u)); --y: calc(25 * var(--u))"></i><i style="--x: calc(36 * var(--u)); --y: calc(17 * var(--u))"></i><i style="--x: calc(9 * var(--u)); --y: calc(8 * var(--u))"></i><i style="--x: calc(18 * var(--u)); --y: calc(0 * var(--u))"></i></span><span>Redesign - <strong>Before</strong></span></h2>
+      <div class="before-layout">
+        <div class="before-images">
+          <figure class="before-shot before-shot-list">
+            <img alt="Original Porsche One Sales stock list" loading="lazy" decoding="async"
+           src="./assets/porsche/original-porsche-one-sales-stock-list-8281ae4503.jpg">
+            <figcaption class="before-ribbon">Original Version - List Page</figcaption>
+          </figure>
+          <figure class="before-shot before-shot-filter">
+            <div class="image-crop"><img alt="Original Porsche One Sales stock filter" loading="lazy" decoding="async"
+           src="./assets/porsche/original-porsche-one-sales-stock-filter-c26995d0a7.jpg"></div>
+            <figcaption class="before-ribbon">Original Version - Filter Page</figcaption>
+          </figure>
+        </div>
+        <div class="before-notes">
+          <h3>Thinkings when doing redesign:</h3>
+          <ol><li>The 33 columns cause webpage <strong>horizontal scrolling</strong>, while some of columns are meaningless. Furthermore, it leads to slow data loading time. Consider to a more intelligent way to manage the columns.</li><li>Search and filter are the cognate functions, inserted in the middle of different kind of button - [Car Configration] .</li><li>The central function - <strong>filter is hidden in the subpage</strong>, users have to do a blind search and requires more clicks, which is quite inefficient.</li><li>The filter conditions do not correspond to the sales consultants’ stock inquiring behavior in daily work.</li><li>Clicking frequency can be used to determine how to allocate the filther criteria, but sometimes it will fail. It is becuase when it comes to filter, it&#x27;s usually a fine-grained classification, and <strong>the finer classified</strong> , <strong>the more diversified users&#x27; needs for information</strong>.For example,to find a car, some people likely search by car models, some people filter by price range, while some people do by the color, it is difficult to estimate which condition is more frequency. In this case, all filter criteria can be tiled out for the user to choose. (E-commerce products like Jd.com&#x27;s Tmall, for example, tend to use matrix filters.)</li></ol>
+        </div>
+      </div>
+    </section>
+
+    <section class="case-inner after" id="section-39">
+      <h2 class="case-heading"><span class="case-heading-mark" aria-hidden="true"><i style="--x: calc(0 * var(--u)); --y: calc(17 * var(--u))"></i><i style="--x: calc(9 * var(--u)); --y: calc(25 * var(--u))"></i><i style="--x: calc(18 * var(--u)); --y: calc(17 * var(--u))"></i><i style="--x: calc(27 * var(--u)); --y: calc(8 * var(--u))"></i><i style="--x: calc(18 * var(--u)); --y: calc(34 * var(--u))"></i><i style="--x: calc(27 * var(--u)); --y: calc(25 * var(--u))"></i><i style="--x: calc(36 * var(--u)); --y: calc(17 * var(--u))"></i><i style="--x: calc(9 * var(--u)); --y: calc(8 * var(--u))"></i><i style="--x: calc(18 * var(--u)); --y: calc(0 * var(--u))"></i></span><span>Redesign - <strong>After</strong></span></h2>
+      <div class="after-rows">
+        <article class="after-row" aria-label="Redesigned inventory list">
+          <figure class="after-figure">
+            <img alt="Redesigned inventory list with filters and numbered annotations" loading="lazy" decoding="async"
+           src="./assets/porsche/redesigned-inventory-list-with-filters-and-numbered-anno-88064076d2.png">
+            <span class="tag-marker" aria-hidden="true" style="left: 3.2407%; top: 50.5556%"><img alt="" loading="lazy" decoding="async"
+           src="./assets/porsche/image-4282178245.svg"><span>1</span></span><span class="tag-marker" aria-hidden="true" style="left: 20.6481%; top: 51.5278%"><img alt="" loading="lazy" decoding="async"
+           src="./assets/porsche/image-4282178245.svg"><span>3</span></span><span class="tag-marker" aria-hidden="true" style="left: 81.2037%; top: 89.0278%"><img alt="" loading="lazy" decoding="async"
+           src="./assets/porsche/image-4282178245.svg"><span>4</span></span><span class="tag-marker" aria-hidden="true" style="left: 83.5185%; top: 50.5556%"><img alt="" loading="lazy" decoding="async"
+           src="./assets/porsche/image-4282178245.svg"><span>2</span></span><span class="tag-marker" aria-hidden="true" style="left: 13.5185%; top: 45.5556%"><img alt="" loading="lazy" decoding="async"
+           src="./assets/porsche/image-4282178245.svg"><span>5</span></span>
+          </figure>
+          <div class="after-notes" lang="zh-Hans">
+<div><h3>1. 列表默认字段列</h3><p>1.1 默认显示7列优先级高的字段（默认值与业务和用户沟通后定下），收起其它字段（目前共33列），外加一列操作列（总是冻列）。</p><p>1.2 同时用户可以通过显示列选项来自定义。</p></div>
+<div><h3>2. 冻列</h3><p>1中定义了默认初始列，避免了过多字段导致的左右滚动，此时不需要冻列。当用户自定义字段超过左右宽度承载内容时，产生冻列，此时需定义冻列的字段是哪些（与业务方沟通）。目前得知会将旧设计中的“VIN车架号”拿出冻列。操作列总是为冻列。</p></div>
+<div><h3>3. 默认排序</h3><p>旧设计为最新入库日期倒序，新版更新为初始默认以车型方式排序，数字字母，建议参照官网。</p><p>同时，用户可以在表头操作可排序项的正序/倒序。</p><p>可排序字段列为：车型、到店日期、车辆总价建议零售价。</p></div>
+<div><h3>4. 条目可以点击/Tap触发详情模态页</h3><p>紫色区域为可触发热区。</p></div>
+<div><h3>5. 增加列表刷新</h3><p>增加原因：用户使用浏览器全页面刷新会丢失已选择的筛选条件。增加后，也将方便使用浏览器全屏的用户。</p></div>
+</div>
+        </article>
+        <article class="after-row" id="section-40" aria-label="Redesigned inventory list with reservations">
+          <figure class="after-figure">
+            <img alt="Redesigned inventory list showing reservation and status controls" loading="lazy" decoding="async"
+           src="./assets/porsche/redesigned-inventory-list-showing-reservation-and-status-8ef5a82c7f.png">
+            <span class="tag-marker" aria-hidden="true" style="left: 84.7222%; top: 24.7222%"><img alt="" loading="lazy" decoding="async"
+           src="./assets/porsche/image-4282178245.svg"><span>2</span></span><span class="tag-marker" aria-hidden="true" style="left: 40.9259%; top: 20.4167%"><img alt="" loading="lazy" decoding="async"
+           src="./assets/porsche/image-4282178245.svg"><span>3</span></span>
+          </figure>
+          <div class="after-notes" lang="zh-Hans">
+<div><h3>1. 用户可选择视图方式，满足不同用户习惯</h3><p>目前页面为列表视图：一页显示结果更多，更效率；</p><p>点击可切换为缩略视图，附车辆缩略图并展示更多条目细节，更直观。</p></div>
+<div><h3>2. 允许定制，因此用户可以选择他们希望的产品工作方式。</h3><p>同时用户可以通过显示列选项来自定义，用户自定义后可以通过【恢复默认值】恢复出厂设置。默认的字段字段总是在最上面。</p></div>
+<div><h3>3. 给予用户控制权：用户可以拖拽表头以自定义字段列的次序（Nice to Have）</h3><p>同时用户可以通过显示列选项来自定义，用户自定义后可以通过【恢复默认值】恢复出厂设置。默认的字段字段总是在最上面。</p></div>
+</div>
+        </article>
+        <article class="after-row" id="section-41" aria-label="Redesigned vehicle card view">
+          <figure class="after-figure cards"><img alt="Redesigned vehicle inventory card view" loading="lazy" decoding="async"
+           src="./assets/porsche/redesigned-vehicle-inventory-card-view-84acaf51af.png"></figure>
+          <div class="after-notes cards-notes" lang="zh-Hans">
+<div><h3>1. 车身颜色，内饰，车辆配置代码字段</h3><p>格式为代码+描述。最多显示20中文字符，更多用“...”省略, Tooltip显示所有文字。</p></div>
+<div><h3>2. 一键复制字段</h3><p>每个车辆信息字段在鼠标hover时可以进行一键复制。</p></div>
+<div><h3>3. 车辆价格信息</h3><p>显示车辆总价建议零售价</p><p>hover/tap显示车辆基本建议零售价，配置建议零售价。 用户点击空白处/其它车辆价格即收起。</p></div>
+<div><h3>4. 备注</h3><p>最多显示20中文字符，更多用“...”省略, Tooltip显示所有文字。</p><p>用户hover为可输入光标，click/tap即可输入（和原来交互方式一样）</p><div class="annotation-demo"><span>已经有客户想订，王先生，年后<img alt="" loading="lazy" decoding="async"
+           src="./assets/porsche/image-1da1a3ffad.svg"></span><i><img alt="" loading="lazy" decoding="async"
+           src="./assets/porsche/image-3783def606.svg"></i><i><img alt="" loading="lazy" decoding="async"
+           src="./assets/porsche/image-ad5a9dd071.svg"></i><img alt="" loading="lazy" decoding="async"
+           src="./assets/porsche/image-be99d8c1a8.svg"></div></div>
+<div><h3>5. 车辆日期信息，优先显示用户最关心的</h3><p>显示到店日期，hover/tap显示更多日期节点。</p></div>
+<div><h3>6. 其他人暂留了车辆</h3><p>当车辆被其他人暂留中，则用户本人无法创建报价和暂留，相关按钮disable禁用。其它视图页面同样。</p></div>
+<div><h3>7. 用户本人暂留了车辆</h3><p>暂留按钮替换为取消暂留按钮，用户可以对暂留状态进行取消。</p><p>其它视图页面同样。</p></div>
+</div>
+        </article>
+      </div>
+      <p class="after-caption">Caption：The pic showing here excludes the branch flows. It was working in Chinese.</p>
+    </section>
+    <section class="final-ui" id="section-42" aria-labelledby="final-ui-title">
+      <div class="final-ui-header">
+        <h2 class="case-heading" id="final-ui-title"><span class="case-heading-mark" aria-hidden="true"><i style="--x: calc(0 * var(--u)); --y: calc(17 * var(--u))"></i><i style="--x: calc(9 * var(--u)); --y: calc(25 * var(--u))"></i><i style="--x: calc(18 * var(--u)); --y: calc(17 * var(--u))"></i><i style="--x: calc(27 * var(--u)); --y: calc(8 * var(--u))"></i><i style="--x: calc(18 * var(--u)); --y: calc(34 * var(--u))"></i><i style="--x: calc(27 * var(--u)); --y: calc(25 * var(--u))"></i><i style="--x: calc(36 * var(--u)); --y: calc(17 * var(--u))"></i><i style="--x: calc(9 * var(--u)); --y: calc(8 * var(--u))"></i><i style="--x: calc(18 * var(--u)); --y: calc(0 * var(--u))"></i></span><span>Redesign - <strong>UI</strong></span></h2>
+      </div>
+      <figure class="final-ui-art">
+        <img class="final-ui-laptop" src="./assets/porsche/porsche-one-sales-vehicle-inventory-on-a-laptop-057ff19a8f.png" alt="Porsche One Sales vehicle inventory on a laptop" width="1024" height="768" loading="lazy" decoding="async">
+        <img class="final-ui-phone" src="./assets/porsche/porsche-one-sales-contract-approval-on-a-phone-2c4e8296f2.png" alt="Porsche One Sales contract approval on a phone" width="1024" height="768" loading="lazy" decoding="async">
+      </figure>
+      <div class="case-end"><a href="./portfolio.html">← Back to home</a></div>
+    </section>
+  </div>
+</main>
+
+<footer id="contact" class="figma-footer">
+<div class="footer-columns"><div class="footer-brand"><p class="footer-signature">Jo Gong</p><p>Crafting premium brand-focused user experiences, robust systems engineering, and state-of-the-art AIGC integrations globally.</p></div>
+<div class="footer-links"><nav aria-label="Footer navigation"><h2>Navigation</h2><a href="./portfolio.html">Home</a><a href="./bmw.html">Work</a><a class="nav-disabled" aria-disabled="true" tabindex="-1">AIGC</a><a href="./about.html">About</a></nav>
+<div><h2>Connect</h2><a href="mailto:hello@jogong.studio">Email</a><a href="https://www.linkedin.com/in/jogong/" target="_blank" rel="noopener noreferrer">LinkedIn</a><span>ReadCV</span><span>Twitter</span></div></div></div>
+<div class="footer-bottom"><p>© 2026 Jo Gong. All rights reserved. Made for a kinder tomorrow.</p><div><span>Privacy Policy</span><span>Terms of Use</span></div></div></footer>
+
+<style id="hero-fade-css">
+  /* Hero visuals fade in on load, coordinated with the existing text reveal.
+     Uses `backwards` fill with no `to` keyframe so each element keeps its own
+     resting position / blend mode (e.g. the car's mix-blend-mode). */
+  @media (prefers-reduced-motion: no-preference) {
+    .connected-car,
+    .connected-phones {
+      animation: hero-fade-rise 1150ms cubic-bezier(.25, .65, .3, 1) var(--hero-fade-delay, 0ms) backwards;
+    }
+    .connected-car { --hero-fade-delay: 60ms; --hero-fade-rise: 32px; }
+    .connected-phones { --hero-fade-delay: 260ms; --hero-fade-rise: 46px; }
+    @keyframes hero-fade-rise {
+      from { opacity: 0; translate: 0 var(--hero-fade-rise, 28px); }
+    }
+  }
+</style>
+
+<style id="text-reveal-css">
+  @media (prefers-reduced-motion: no-preference) {
+    [data-text-reveal] { --text-reveal-rise: 16px; }
+    [data-text-reveal="pending"]:not(:focus-within) { opacity: 0; }
+    [data-text-reveal="entering"]:not(:focus-within) {
+      animation: text-reveal-in 1050ms cubic-bezier(.25, .65, .3, 1) var(--text-reveal-delay, 0ms) backwards;
+    }
+    :is(.project-tags > li, .before-ribbon, .ui-redesign-badge, .tag-marker)[data-text-reveal] { --text-reveal-rise: 8px; }
+    @keyframes text-reveal-in {
+      from { opacity: 0; translate: 0 var(--text-reveal-rise); }
+      to   { opacity: 1; translate: 0 0; }
+    }
+  }
+</style>
+
+<script id="text-reveal-js">
+(function () {
+  var motion = window.matchMedia('(prefers-reduced-motion: reduce)');
+  if (motion.matches || !('IntersectionObserver' in window) || !window.CSS || !CSS.supports('translate', '0 1px')) return;
+
+  var nodes = document.querySelectorAll(
+    'main :is(h1, h2, h3, h4, h5, h6, [role="heading"], p, .project-tags > li, .drd ul > li, .before-ribbon, .ui-redesign-badge, .tag-marker)'
+  );
+  var groups = new WeakMap();
+  var io = new IntersectionObserver(function (entries) {
+    entries.forEach(function (entry) {
+      if (!entry.isIntersecting) return;
+      entry.target.dataset.textReveal = 'entering';
+      io.unobserve(entry.target);
+    });
+  }, { threshold: .08 });
+
+  nodes.forEach(function (el) {
+    var rect = el.getBoundingClientRect();
+    if (!rect.width || !rect.height) return;
+    var group = el.closest('.project-copy, .after-row, figure, article, section, footer') || document.body;
+    var index = groups.get(group) || 0;
+    groups.set(group, index + 1);
+    el.style.setProperty('--text-reveal-delay', Math.min(index, 4) * 80 + 'ms');
+    el.addEventListener('focusin', function () {
+      io.unobserve(el);
+      delete el.dataset.textReveal;
+    }, { once: true });
+    el.dataset.textReveal = 'pending';
+    io.observe(el);
+  });
+  if (motion.addEventListener) {
+    motion.addEventListener('change', function (event) {
+      if (!event.matches) return;
+      io.disconnect();
+      nodes.forEach(function (el) { delete el.dataset.textReveal; });
+    });
+  }
+})();
+</script>
+</body>
+</html>

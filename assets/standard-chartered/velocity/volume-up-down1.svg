@@ -1,0 +1,26 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="110.501" height="113.632" viewBox="0 0 110.501 113.632" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="Volume up/down">
+<path id="Volume Down" opacity="0.838402" d="M47.0471 62.1165C48.4562 60.8217 50.621 62.8443 50.621 63.7928L0.985541 113.632C-0.0631636 113.349 -0.292922 112.573 0.382873 110.694C0.434927 110.549 0.985541 109.719 0.985541 109.719C0.985541 109.719 45.638 63.4113 47.0471 62.1165Z" fill-rule="evenodd" clip-rule="evenodd" fill="url(#paint0_linear_0_317)"/>
+<path id="Volume Up" opacity="0.838402" d="M107.187 0.435097C108.458 -0.753551 110.501 0.768752 110.501 1.7173L61.5954 51.7025C60.6223 51.7025 60.4631 50.8964 60.8754 49.16C61.2155 47.7275 62.3569 46.6782 63.3803 45.6197C71.1329 37.6023 106.057 1.49158 107.187 0.435097Z" fill-rule="evenodd" clip-rule="evenodd" fill="url(#paint1_linear_0_317)"/>
+</g>
+<defs>
+<linearGradient id="paint0_linear_0_317" x1="23.6883" y1="34.9076" x2="-27.3426" y2="82.7203" gradientUnits="userSpaceOnUse">
+<stop stop-color="#351C0A"/>
+<stop offset="0.011189" stop-color="#EBC8AC"/>
+<stop offset="0.0350091" stop-color="#87684E"/>
+<stop offset="0.0784303" stop-color="#AA8567"/>
+<stop offset="0.917148" stop-color="#AE8B6D"/>
+<stop offset="0.959243" stop-color="#8F6F53"/>
+<stop offset="0.976659" stop-color="#F0DED0"/>
+<stop offset="1" stop-color="#1A0900"/>
+</linearGradient>
+<linearGradient id="paint1_linear_0_317" x1="83.9847" y1="-26.6684" x2="33.2224" y2="20.3684" gradientUnits="userSpaceOnUse">
+<stop stop-color="#351C0A"/>
+<stop offset="0.011189" stop-color="#EBC8AC"/>
+<stop offset="0.0350091" stop-color="#AA8567"/>
+<stop offset="0.942623" stop-color="#C29D7B"/>
+<stop offset="0.976659" stop-color="#F0DED0"/>
+<stop offset="1" stop-color="#1A0900"/>
+</linearGradient>
+</defs>
+</svg>

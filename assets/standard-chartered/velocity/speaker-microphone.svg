@@ -1,0 +1,24 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="44.894" height="38.6413" viewBox="0 0 44.894 38.6413" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="Speaker / Microphone ">
+<path id="Mask" d="M36.5316 1.23233C38.3187 -0.270418 40.8819 -0.412639 42.824 0.883189L43.3725 1.24917C43.6504 1.4346 43.8997 1.65983 44.1123 1.91767C45.3132 3.37404 45.1074 5.52929 43.6527 6.73154L6.02835 37.8249C5.87012 37.9556 5.70091 38.0724 5.52259 38.174C3.81306 39.148 1.63854 38.5502 0.665665 36.8388C-0.548178 34.7035 -0.0649097 32.0049 1.8143 30.4247L36.5316 1.23233Z" fill-rule="evenodd" clip-rule="evenodd" fill="url(#paint0_linear_0_596)"/>
+<mask id="mask0_0_596" style="mask-type:luminance" maskUnits="userSpaceOnUse" x="0" y="0" width="45" height="39">
+<path id="Mask_2" d="M36.5316 1.23233C38.3187 -0.270418 40.8819 -0.412639 42.824 0.883189L43.3725 1.24917C43.6504 1.4346 43.8997 1.65983 44.1123 1.91767C45.3132 3.37404 45.1074 5.52929 43.6527 6.73154L6.02835 37.8249C5.87012 37.9556 5.70091 38.0724 5.52259 38.174C3.81306 39.148 1.63854 38.5502 0.665665 36.8388C-0.548178 34.7035 -0.0649097 32.0049 1.8143 30.4247L36.5316 1.23233Z" fill-rule="evenodd" clip-rule="evenodd" fill="white"/>
+</mask>
+<g mask="url(#mask0_0_596)">
+<path id="Speaker Copy" d="M34.7804 1.23233C36.5676 -0.270418 39.1308 -0.412639 41.0729 0.883189L41.6214 1.24917C41.8993 1.4346 42.1485 1.65983 42.3611 1.91767C43.5621 3.37404 43.3563 5.52929 41.9015 6.73154L4.27719 37.8249C4.11896 37.9556 3.94975 38.0724 3.77143 38.174C2.0619 39.148 -0.112617 38.5502 -1.0855 36.8388C-2.29934 34.7035 -1.81607 32.0049 0.063141 30.4247L34.7804 1.23233Z" fill-rule="evenodd" clip-rule="evenodd" fill="url(#paint1_linear_0_596)"/>
+</g>
+</g>
+<defs>
+<linearGradient id="paint0_linear_0_596" x1="14.0749" y1="-14.1399" x2="-12.46" y2="30.9062" gradientUnits="userSpaceOnUse">
+<stop stop-color="#020202"/>
+<stop offset="0.0543466" stop-color="#363636"/>
+<stop offset="0.144263" stop-color="#616161"/>
+<stop offset="0.936155" stop-color="#6B6B6B"/>
+<stop offset="1" stop-color="#262626"/>
+</linearGradient>
+<linearGradient id="paint1_linear_0_596" x1="25.1979" y1="20.7522" x2="21.5457" y2="14.728" gradientUnits="userSpaceOnUse">
+<stop stop-color="#2C2C2C"/>
+<stop offset="1" stop-color="#1A1A1A"/>
+</linearGradient>
+</defs>
+</svg>

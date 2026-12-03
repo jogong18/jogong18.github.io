@@ -1,0 +1,370 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Jo Gong — About</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Crimson+Text:wght@400&family=DM+Sans:opsz,wght@9..40,400;9..40,600;9..40,700&family=IBM+Plex+Mono&family=WindSong&display=swap"
+      rel="stylesheet"
+    />
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: {
+              pine: '#121c18',
+              edge: '#466052',
+              label: '#b4dfcb',
+              cream: '#f0eee2',
+              cream2: '#f6efdf',
+              muted: '#bdccc3',
+              card: '#19382d',
+              about: '#14282c',
+              exp: '#122722',
+              footer: '#0a0a0a',
+            },
+            fontFamily: {
+              script: ['"WindSong"', 'cursive'],
+              serif: ['"Crimson Text"', 'Georgia', 'serif'],
+              sans: ['"DM Sans"', 'system-ui', 'sans-serif'],
+              mono: ['"IBM Plex Mono"', 'monospace'],
+            },
+          },
+        },
+      };
+    </script>
+    <style id="about-reveal-css">
+      @media (prefers-reduced-motion: no-preference) {
+        [data-about-reveal] { --about-reveal-rise: 8px; }
+        :is(main article, main #work)[data-about-reveal] { --about-reveal-rise: 16px; }
+        [data-about-reveal="pending"]:not(:focus-within) {
+          opacity: 0;
+          translate: 0 var(--about-reveal-rise);
+        }
+        [data-about-reveal="entering"]:not(:focus-within) {
+          animation: about-reveal-in 1050ms cubic-bezier(.25, .65, .3, 1) var(--about-reveal-delay, 0ms) backwards;
+        }
+        @media (max-width: 760px) {
+          [data-about-reveal] { --about-reveal-rise: 6px; }
+          :is(main article, main #work)[data-about-reveal] { --about-reveal-rise: 12px; }
+        }
+        @keyframes about-reveal-in {
+          from { opacity: 0; translate: 0 var(--about-reveal-rise); }
+          to   { opacity: 1; translate: 0 0; }
+        }
+      }
+    </style>
+<style>
+a.nav-disabled{pointer-events:none;cursor:not-allowed;opacity:.4;text-decoration:none}
+</style>
+</head>
+  <body class="bg-pine font-sans text-cream antialiased [color-scheme:dark] [&_a:focus-visible]:outline [&_a:focus-visible]:outline-2 [&_a:focus-visible]:outline-offset-4 [&_a:focus-visible]:outline-label">
+    <header class="fixed left-1/2 top-4 z-50 flex h-[56px] w-[540px] max-w-[calc(100%-32px)] -translate-x-1/2 items-center justify-between gap-2 rounded-full border border-white/[0.11] bg-white/[0.035] px-3 backdrop-blur-[20px] min-[380px]:px-5 sm:top-8 sm:h-[60px] sm:px-[30px]">
+      <a class="shrink-0 whitespace-nowrap font-script text-[23px] leading-none text-[#f4ecdd] sm:text-[30px]" href="./portfolio.html" aria-label="Jo Gong home">Jo Gong</a>
+      <nav class="flex items-center gap-2.5 text-[11px] leading-[18px] text-[#e5dfd4] min-[380px]:gap-4 sm:gap-7 sm:text-[12px]" aria-label="Main navigation">
+        <a class="transition hover:text-white" href="./portfolio.html">Home</a>
+        <a class="transition hover:text-white" href="./bmw.html">Work</a>
+        <a class="nav-disabled" aria-disabled="true" tabindex="-1">AIGC</a>
+        <a class="text-white" href="#about" aria-current="page">About</a>
+      </nav>
+    </header>
+
+    <main class="mx-auto w-[calc(100%-32px)] max-w-[1654px] pb-[80px] pt-[104px] sm:w-[calc(100%-64px)] sm:pb-[144px] sm:pt-[144px] xl:w-[86.145833%] xl:pb-[229px] xl:pt-[166px]">
+      <section id="about" aria-label="About Jo Gong" class="grid scroll-mt-28 gap-[16px] sm:grid-cols-2 xl:grid-cols-[minmax(0,818fr)_minmax(0,400fr)_minmax(0,400fr)] xl:gap-x-[17px]">
+        <article class="relative isolate overflow-hidden rounded-[25px] bg-about p-5 ring-1 ring-inset ring-edge sm:col-span-2 sm:p-7 xl:col-span-1 xl:row-span-2 xl:min-h-[772px]">
+          <img src="./assets/About/portrait-figma.png" alt="Jo Gong portrait" class="pointer-events-none absolute left-1/2 top-0 h-[260px] w-auto max-w-none -translate-x-1/2 object-contain saturate-[0.9] [mask-image:linear-gradient(to_right,transparent_0%,black_28%,black_70%,transparent_100%)] sm:h-[330px] xl:h-[558px]" />
+          <div aria-hidden="true" class="pointer-events-none absolute inset-x-0 top-0 h-[261px] bg-[linear-gradient(180deg,rgba(20,40,44,.85)_0%,rgba(20,40,44,.15)_8%,transparent_20%,transparent_46%,rgba(20,40,44,.24)_64%,rgba(20,40,44,.78)_79%,rgba(20,40,44,.98)_91%,#14282c_100%)] sm:h-[331px] xl:h-[559px]"></div>
+          <img src="./assets/About/about-portrait-atmosphere.png" alt="" class="pointer-events-none absolute inset-0 h-full w-full object-fill" />
+          <div class="relative">
+            <h1 class="flex items-center gap-[11px] font-mono text-[14px] font-normal leading-[22px] text-label">
+              <span aria-hidden="true" class="h-[7px] w-[7px] shrink-0 rounded-full bg-label"></span>
+              ABOUT ME
+            </h1>
+            <p class="mx-auto mt-[200px] max-w-[719px] text-[15px] leading-[1.8] text-cream sm:mt-[266px] sm:text-[18px] xl:mt-[418px] xl:text-[clamp(16px,1.0417vw,20px)] xl:leading-[1.8]">
+              Hi, I’m Jo Gong, an outcome-driven designer focused on delivering user-centered design and creating intuitive product solutions for complex problems, in various fields such as banking, automotive, education, health, and music. I enjoy collaborating with teams and have 10 years of experience designing consumer apps, business apps, and enterprise SaaS products, connecting strategy, development, and business goals.
+            </p>
+          </div>
+        </article>
+
+        <article aria-labelledby="practice-label" class="min-w-0 rounded-[25px] bg-card bg-[radial-gradient(ellipse_48%_49%_at_94%_14%,rgba(128,171,133,.61),rgba(128,171,133,.43)_37%,rgba(128,171,133,.17)_72%,transparent)] p-5 ring-1 ring-inset ring-edge sm:min-h-[290px] sm:p-7 xl:min-h-[324px]">
+          <h2 id="practice-label" class="flex items-center gap-[11px] font-mono text-[14px] font-normal leading-[22px] text-label">
+            <span aria-hidden="true" class="h-[7px] w-[7px] shrink-0 rounded-full bg-label"></span>
+            DESIGN PRACTICE
+          </h2>
+          <div class="mt-10 flex items-end gap-4 xl:mt-[68px] xl:gap-[30px]">
+            <span class="font-serif text-[88px] leading-[74px] text-cream2 xl:text-[clamp(86px,6.25vw,120px)]">10+</span>
+            <span class="translate-y-[6px] text-[20px] leading-[31px] text-cream xl:text-[24px]">years</span>
+          </div>
+          <p class="mt-[38px] text-[16px] leading-[21px] text-muted xl:mt-[53px]">
+            Consumer apps, business apps,<br />and enterprise SaaS
+          </p>
+        </article>
+
+        <article aria-labelledby="contact-label" class="min-w-0 rounded-[25px] bg-card bg-[radial-gradient(ellipse_43%_37%_at_88%_95%,rgba(190,161,107,.57),rgba(190,161,107,.40)_37%,rgba(190,161,107,.16)_72%,transparent)] p-5 ring-1 ring-inset ring-edge sm:p-7">
+          <h2 id="contact-label" class="flex items-center gap-[11px] font-mono text-[14px] font-normal leading-[22px] text-label">
+            <span aria-hidden="true" class="h-[7px] w-[7px] shrink-0 rounded-full bg-label"></span>
+            CONTACT
+          </h2>
+          <p class="mt-[25px] font-serif text-[38px] leading-[58px] text-cream2 xl:text-[46px]">Let’s talk.</p>
+          <div class="mt-[27px]">
+            <a class="flex min-h-[58px] items-center gap-3 break-all text-[15px] leading-[21px] text-cream transition hover:text-white min-[1480px]:gap-[18px] xl:text-[16px]" href="mailto:gongjun18@gmail.com">
+              <img src="./assets/About/about-contact-email.png" alt="" class="h-[27.5px] w-[27.5px] shrink-0" />
+              gongjun18@gmail.com
+            </a>
+            <a class="flex min-h-[58px] items-center gap-3 text-[15px] leading-[21px] text-cream transition hover:text-white min-[1480px]:gap-[18px] xl:text-[16px]" href="tel:+8618116265672">
+              <img src="./assets/About/about-contact-phone.png" alt="" class="h-[27.5px] w-[27.5px] shrink-0" />
+              +86 18116265672
+            </a>
+          </div>
+        </article>
+
+        <article aria-labelledby="process-label" class="rounded-[25px] bg-card bg-[radial-gradient(ellipse_54%_37%_at_44%_62%,rgba(164,172,104,.62),rgba(164,172,104,.43)_37%,rgba(164,172,104,.17)_72%,transparent)] p-5 ring-1 ring-inset ring-edge sm:col-span-2 sm:p-7 xl:min-h-[432px]">
+          <h2 id="process-label" class="flex items-center gap-[11px] font-mono text-[14px] font-normal leading-[22px] text-label">
+            <span aria-hidden="true" class="h-[7px] w-[7px] shrink-0 rounded-full bg-label"></span>
+            DESIGN PROCESS
+          </h2>
+          <ol class="mt-8 grid grid-cols-2 gap-x-4 gap-y-6 sm:grid-cols-4 xl:mt-[87px] xl:gap-x-[23px]">
+            <li class="min-w-0 text-center">
+              <img src="./assets/About/about-process-understand.png" width="347" height="345" alt="" class="mx-auto aspect-square w-full max-w-[174px] object-contain" />
+              <p class="mt-3 font-serif text-[22px] leading-[36px] text-cream2 sm:text-[clamp(22px,1.46vw,28px)] xl:mt-[18px]">Understand</p>
+              <p class="mt-1 text-[14px] leading-5 text-muted">People &amp; context</p>
+            </li>
+            <li class="min-w-0 text-center">
+              <img src="./assets/About/about-process-explore.png" width="347" height="345" alt="" class="mx-auto aspect-square w-full max-w-[174px] object-contain" />
+              <p class="mt-3 font-serif text-[22px] leading-[36px] text-cream2 sm:text-[clamp(22px,1.46vw,28px)] xl:mt-[18px]">Explore</p>
+              <p class="mt-1 text-[14px] leading-5 text-muted">Ideas &amp; directions</p>
+            </li>
+            <li class="min-w-0 text-center">
+              <img src="./assets/About/about-process-prototype.png" width="347" height="345" alt="" class="mx-auto aspect-square w-full max-w-[174px] object-contain" />
+              <p class="mt-3 font-serif text-[22px] leading-[36px] text-cream2 sm:text-[clamp(22px,1.46vw,28px)] xl:mt-[18px]">Prototype</p>
+              <p class="mt-1 text-[14px] leading-5 text-muted">Make it tangible</p>
+            </li>
+            <li class="min-w-0 text-center">
+              <img src="./assets/About/about-process-refine.png" width="347" height="345" alt="" class="mx-auto aspect-square w-full max-w-[174px] object-contain" />
+              <p class="mt-3 font-serif text-[22px] leading-[36px] text-cream2 sm:text-[clamp(22px,1.46vw,28px)] xl:mt-[18px]">Refine</p>
+              <p class="mt-1 text-[14px] leading-5 text-muted">Test &amp; improve</p>
+            </li>
+          </ol>
+        </article>
+      </section>
+
+      <section id="work" aria-labelledby="experience-label" class="relative mt-8 overflow-hidden rounded-[25px] bg-exp bg-[radial-gradient(ellipse_28%_23%_at_15%_98%,rgba(181,140,81,.32),rgba(146,123,79,.17)_48%,transparent),radial-gradient(ellipse_48%_35%_at_52%_81%,rgba(163,139,88,.16),rgba(163,139,88,.10)_42%,transparent),radial-gradient(ellipse_40%_46%_at_86%_5%,rgba(56,106,120,.39),rgba(47,86,98,.20)_53%,transparent),radial-gradient(ellipse_38%_55%_at_14%_29%,rgba(63,135,145,.46),rgba(50,114,123,.27)_48%,transparent)] px-5 py-[30px] ring-1 ring-inset ring-edge sm:mt-10 sm:px-[36px] xl:mt-[60px] xl:min-h-[569px]">
+        <h2 id="experience-label" class="flex items-center gap-[11px] font-mono text-[14px] font-normal leading-[22px] text-label">
+          <span aria-hidden="true" class="h-[7px] w-[7px] shrink-0 rounded-full bg-label"></span>
+          EXPERIENCE
+        </h2>
+        <div class="relative z-10 mt-[30px] grid gap-x-[33px] gap-y-8 sm:grid-cols-2 xl:grid-cols-4">
+          <div class="relative">
+            <span aria-hidden="true" class="absolute -left-1 top-[91px] hidden h-2 w-2 rounded-full bg-[#abd4c1] xl:block"></span>
+            <h3 class="text-left font-serif text-[30px] leading-[1.3] text-[#abd4c1] xl:text-[clamp(32px,2.292vw,44px)] xl:leading-[74px]">2016–18</h3>
+            <div class="mt-3 border-t border-label/25 pt-3 xl:mt-[42.7px] xl:border-0 xl:pt-0">
+              <p class="text-left font-serif text-[24px] leading-[1.3] text-[#f4eee0] xl:text-[clamp(24px,1.563vw,30px)]">italki</p>
+              <p class="mt-[7px] text-[14px] leading-[22px] text-[#dae6dd] xl:text-[clamp(14px,.886vw,17px)]">User Experience</p>
+              <p class="mt-[7px] text-[13px] leading-[18px] text-[#b0c6be] xl:text-[14px]">Aug 2016 – Dec 2018 · Fixed term</p>
+            </div>
+          </div>
+          <div class="relative">
+            <span aria-hidden="true" class="absolute -left-1 top-[91px] hidden h-2 w-2 rounded-full bg-[#abd4c1] xl:block"></span>
+            <h3 class="text-left font-serif text-[30px] leading-[1.3] text-[#abd4c1] xl:text-[clamp(32px,2.292vw,44px)] xl:leading-[74px]">2019</h3>
+            <div class="mt-3 border-t border-label/25 pt-3 xl:mt-[42.7px] xl:border-0 xl:pt-0 space-y-6 xl:space-y-[27.7px]">
+              <div>
+                <p class="text-left font-serif text-[24px] leading-[1.3] text-[#f4eee0] xl:text-[clamp(24px,1.563vw,30px)]">AWB Health Management</p>
+                <p class="mt-[7px] text-[14px] leading-[22px] text-[#dae6dd] xl:text-[clamp(14px,.886vw,17px)]">Product Designer</p>
+                <p class="mt-[7px] text-[13px] leading-[18px] text-[#b0c6be] xl:text-[14px]">Apr 2019 – Jul 2019 · Freelance</p>
+              </div>
+              <div>
+                <p class="text-left font-serif text-[24px] leading-[1.3] text-[#f4eee0] xl:text-[clamp(24px,1.563vw,30px)]">Anghami</p>
+                <p class="mt-[7px] text-[14px] leading-[22px] text-[#dae6dd] xl:text-[clamp(14px,.886vw,17px)]">Product Designer</p>
+                <p class="mt-[7px] text-[13px] leading-[18px] text-[#b0c6be] xl:text-[14px]">Aug 2019 – Oct 2019 · Freelance</p>
+              </div>
+            </div>
+          </div>
+          <div class="relative">
+            <span aria-hidden="true" class="absolute -left-1 top-[91px] hidden h-2 w-2 rounded-full bg-[#abd4c1] xl:block"></span>
+            <h3 class="text-left font-serif text-[30px] leading-[1.3] text-[#abd4c1] xl:text-[clamp(32px,2.292vw,44px)] xl:leading-[74px]">2019–21</h3>
+            <div class="mt-3 border-t border-label/25 pt-3 xl:mt-[42.7px] xl:border-0 xl:pt-0 space-y-6 xl:space-y-[27.7px]">
+              <div>
+                <p class="text-left font-serif text-[24px] leading-[1.3] text-[#f4eee0] xl:text-[clamp(24px,1.563vw,30px)]">Porsche</p>
+                <p class="mt-[7px] text-[14px] leading-[22px] text-[#dae6dd] xl:text-[clamp(14px,.886vw,17px)]">Senior UX/UI Designer</p>
+                <p class="mt-[7px] text-[13px] leading-[18px] text-[#b0c6be] xl:text-[14px]">Nov 2019 – Mar 2020 · Contract</p>
+              </div>
+              <div>
+                <p class="text-left font-serif text-[24px] leading-[1.3] text-[#f4eee0] xl:text-[clamp(24px,1.563vw,30px)]">BMW</p>
+                <p class="mt-[7px] text-[14px] leading-[22px] text-[#dae6dd] xl:text-[clamp(14px,.886vw,17px)]">Senior UX/UI Designer</p>
+                <p class="mt-[7px] text-[13px] leading-[18px] text-[#b0c6be] xl:text-[14px]">Mar 2020 – Oct 2020 · Contract</p>
+              </div>
+              <div>
+                <p class="text-left font-serif text-[24px] leading-[1.3] text-[#f4eee0] xl:text-[clamp(24px,1.563vw,30px)]">Boehringer Ingelheim</p>
+                <p class="mt-[7px] text-[14px] leading-[22px] text-[#dae6dd] xl:text-[clamp(14px,.886vw,17px)]">Senior Product Designer</p>
+                <p class="mt-[7px] text-[13px] leading-[18px] text-[#b0c6be] xl:text-[14px]">Nov 2020 – May 2021 · Contract</p>
+              </div>
+            </div>
+          </div>
+          <div class="relative">
+            <span aria-hidden="true" class="absolute -left-1 top-[91px] hidden h-2 w-2 rounded-full bg-[#abd4c1] xl:block"></span>
+            <h3 class="text-left font-serif text-[30px] leading-[1.3] text-[#abd4c1] xl:text-[clamp(32px,2.292vw,44px)] xl:leading-[74px]">2021–25</h3>
+            <div class="mt-3 border-t border-label/25 pt-3 xl:mt-[42.7px] xl:border-0 xl:pt-0">
+              <p class="text-left font-serif text-[24px] leading-[1.3] text-[#f4eee0] xl:text-[clamp(24px,1.563vw,30px)]">Standard Chartered Bank</p>
+              <p class="mt-[7px] text-[14px] leading-[22px] text-[#dae6dd] xl:text-[clamp(14px,.886vw,17px)]">Senior Digital Experience Design Lead</p>
+              <p class="mt-[7px] text-[13px] leading-[18px] text-[#b0c6be] xl:text-[14px]">May 2021 – 2025 · Permanent</p>
+            </div>
+          </div>
+        </div>
+        <div aria-hidden="true" class="pointer-events-none absolute left-[36px] right-[36px] top-[176.7px] hidden h-[1.4px] bg-[#a6c5b4]/[0.42] xl:block"></div>
+      </section>
+
+      <section class="mt-8 grid gap-[17px] sm:mt-10 lg:grid-cols-2 xl:mt-[60px]">
+        <article aria-labelledby="education-label" class="rounded-[25px] bg-[#0d2522] bg-[url('./assets/About/education-bg.png')] bg-cover bg-center p-5 ring-1 ring-inset ring-edge sm:p-[37.4px] xl:min-h-[427px]">
+          <h2 id="education-label" class="flex items-center gap-[11px] font-mono text-[14px] font-normal leading-[22px] text-label">
+            <span aria-hidden="true" class="h-[7px] w-[7px] shrink-0 rounded-full bg-label"></span>
+            EDUCATION
+          </h2>
+          <div class="mt-7 space-y-[29px]">
+            <div class="relative pl-[14px] before:absolute before:left-0 before:top-[6.5px] before:h-[5px] before:w-[5px] before:rounded-full before:bg-label">
+              <p class="font-mono text-[14px] leading-[18px] text-label">2004–2008</p>
+              <h3 class="mt-[6px] text-[22px] font-semibold leading-[29px] text-cream">University of Dayton</h3>
+              <p class="mt-[6px] text-[16.5px] leading-[22px] text-muted">Industrial Design &amp; Automation</p>
+            </div>
+            <div class="relative pl-[14px] before:absolute before:left-0 before:top-[6.5px] before:h-[5px] before:w-[5px] before:rounded-full before:bg-label">
+              <p class="font-mono text-[14px] leading-[18px] text-label">2017</p>
+              <h3 class="mt-[6px] text-[22px] font-semibold leading-[29px] text-cream">General Assembly</h3>
+              <p class="mt-[6px] text-[16.5px] leading-[22px] text-muted">UX/UI Design</p>
+            </div>
+            <div class="relative pl-[14px] before:absolute before:left-0 before:top-[6.5px] before:h-[5px] before:w-[5px] before:rounded-full before:bg-label">
+              <p class="font-mono text-[14px] leading-[18px] text-label">2019</p>
+              <h3 class="mt-[6px] text-[22px] font-semibold leading-[29px] text-cream">Le Wagon</h3>
+              <p class="mt-[6px] text-[16.5px] leading-[22px] text-muted">Full-stack Developer Program</p>
+            </div>
+          </div>
+        </article>
+
+        <article aria-labelledby="tools-label" class="rounded-[25px] bg-[#07110e] bg-[url('./assets/About/toolstack-bg.png')] bg-cover bg-center p-5 ring-1 ring-inset ring-edge sm:px-9 sm:py-[30px] xl:min-h-[427px]">
+          <h2 id="tools-label" class="flex items-center gap-[11px] font-mono text-[14px] font-normal leading-[22px] text-label">
+            <span aria-hidden="true" class="h-[7px] w-[7px] shrink-0 rounded-full bg-label"></span>
+            TOOL STACK
+          </h2>
+          <ul class="mt-24 grid grid-cols-3 gap-x-3 gap-y-4 text-center text-[12px] leading-[18px] text-cream sm:grid-cols-5 xl:mt-[132.7px] xl:gap-x-[19.3px] xl:gap-y-[22.8px] xl:text-[14px] [&_img]:mx-auto [&_img]:aspect-[134/69] [&_img]:w-full [&_span]:mt-[7px] [&_span]:block">
+            <li><img src="./assets/About/about-tool-figma.png" alt="" /><span>Figma</span></li>
+            <li><img src="./assets/About/about-tool-codex.png" alt="" /><span>Codex</span></li>
+            <li><img src="./assets/About/about-tool-claude.png" alt="" /><span>Claude</span></li>
+            <li><img src="./assets/About/about-tool-tapnow.png" alt="" /><span>Tapnow</span></li>
+            <li><img src="./assets/About/about-tool-libtv.png" alt="" /><span>LibTV</span></li>
+            <li><img src="./assets/About/about-tool-illustrator.png" alt="" /><span>Illustrator</span></li>
+            <li><img src="./assets/About/about-tool-photoshop.png" alt="" /><span>Photoshop</span></li>
+            <li><img src="./assets/About/about-tool-lightroom.png" alt="" /><span>Lightroom</span></li>
+            <li><img src="./assets/About/about-tool-rive.png" alt="" /><span>Rive</span></li>
+            <li><img src="./assets/About/about-tool-lottielab.png" alt="" /><span>LottieLab</span></li>
+          </ul>
+        </article>
+      </section>
+    </main>
+
+    <footer id="contact" class="bg-footer px-5 pb-10 pt-14 text-white sm:px-8 xl:px-[80px] xl:pt-20">
+      <div class="mx-auto w-full max-w-[1760px]">
+        <div class="flex flex-col justify-between gap-10 lg:flex-row">
+          <div class="max-w-[400px]">
+            <p class="font-script text-[48px] leading-[48px]">Jo Gong</p>
+            <p class="mt-[24px] text-[14px] leading-[21px] text-white/[0.55]">
+              Crafting premium brand-focused user experiences, robust systems engineering, and state-of-the-art AIGC integrations globally.
+            </p>
+          </div>
+          <div class="flex gap-12 sm:gap-20">
+            <nav class="flex flex-col items-start gap-4" aria-label="Footer navigation">
+              <h2 class="text-[13px] font-bold uppercase leading-[17px]">Navigation</h2>
+              <a class="text-[14px] leading-[18px] text-white/[0.55] hover:text-white" href="./portfolio.html">Home</a>
+              <a class="text-[14px] leading-[18px] text-white/[0.55] hover:text-white" href="./bmw.html">Work</a>
+              <a class="nav-disabled" aria-disabled="true" tabindex="-1">AIGC</a>
+              <a class="text-[14px] leading-[18px] text-white/[0.55] hover:text-white" href="#about">About</a>
+            </nav>
+            <div class="flex flex-col items-start gap-4">
+              <h2 class="text-[13px] font-bold uppercase leading-[17px]">Connect</h2>
+              <a class="text-[14px] leading-[18px] text-white/[0.55] hover:text-white" href="mailto:gongjun18@gmail.com">Email</a>
+              <a class="text-[14px] leading-[18px] text-white/[0.55] hover:text-white" href="https://www.linkedin.com/in/jogong/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+              <span class="text-[14px] leading-[18px] text-white/[0.55]">ReadCV</span>
+              <span class="text-[14px] leading-[18px] text-white/[0.55]">Twitter</span>
+            </div>
+          </div>
+        </div>
+        <div class="mt-10 flex flex-col justify-between gap-4 border-t border-white/10 pt-6 text-[12px] leading-[16px] text-white/[0.55] sm:flex-row xl:mt-16">
+          <p>© 2026 Jo Gong. All rights reserved. Made for a kinder tomorrow.</p>
+          <div class="flex gap-10">
+            <span>Privacy Policy</span>
+            <span>Terms of Use</span>
+          </div>
+        </div>
+      </div>
+    </footer>
+    <script id="about-reveal-js">
+    (function () {
+      var motion = window.matchMedia('(prefers-reduced-motion: reduce)');
+      if (motion.matches || !('IntersectionObserver' in window) || !window.CSS || !CSS.supports('translate', '0 1px')) return;
+
+      var cards = document.querySelectorAll('main article, main section[id="work"]');
+      var textNodes = document.querySelectorAll(
+        'main :is(h1, h2, h3, h4, h5, h6, [role="heading"], p, li, a)'
+      );
+      var targets = Array.prototype.slice.call(cards).concat(Array.prototype.slice.call(textNodes));
+      var groups = [];
+
+      targets.forEach(function (target) {
+        var isCard = target.matches('article') || target.id === 'work';
+        var group;
+        if (isCard) {
+          group = target.closest('section');
+        } else if (target.closest('article')) {
+          group = target.closest('article');
+        } else if (target.closest('#work')) {
+          group = target.closest('#work');
+        } else {
+          group = target.closest('section') || target.closest('footer') || document.body;
+        }
+        var bucket = null;
+        for (var i = 0; i < groups.length; i++) {
+          if (groups[i].key === group) { bucket = groups[i].members; break; }
+        }
+        if (!bucket) { bucket = []; groups.push({ key: group, members: bucket }); }
+        bucket.push(target);
+      });
+
+      groups.forEach(function (entry) {
+        entry.members.forEach(function (target, index) {
+          target.style.setProperty('--about-reveal-delay', (index * 70) + 'ms');
+        });
+      });
+
+      var io = new IntersectionObserver(function (entries) {
+        entries.forEach(function (entry) {
+          if (!entry.isIntersecting) return;
+          entry.target.dataset.aboutReveal = 'entering';
+          io.unobserve(entry.target);
+        });
+      }, { threshold: .01, rootMargin: '0px 0px -2% 0px' });
+
+      targets.forEach(function (target) {
+        target.addEventListener('focusin', function () {
+          io.unobserve(target);
+          delete target.dataset.aboutReveal;
+        }, { once: true });
+        if (target.getBoundingClientRect().top < window.innerHeight) {
+          target.dataset.aboutReveal = 'entering';
+        } else {
+          io.observe(target);
+          target.dataset.aboutReveal = 'pending';
+        }
+      });
+
+      if (motion.addEventListener) {
+        motion.addEventListener('change', function (event) {
+          if (!event.matches) return;
+          io.disconnect();
+          targets.forEach(function (target) { delete target.dataset.aboutReveal; });
+        });
+      }
+    })();
+    </script>
+  </body>
+</html>

@@ -1,0 +1,26 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="8.77217" height="8.37031" viewBox="0 0 8.77217 8.37031" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="Group 2">
+<g id="Oval Copy 7" filter="url(#filter0_d_0_681)">
+<path d="M4.38613 6.01434C6.80847 7.8647 8.77217 8.43635 8.77217 7.29115C8.77217 6.14595 6.80847 3.71757 4.38613 1.86721C1.96378 0.0168449 8.10623e-05 -0.5548 8.10623e-05 0.5904C8.10623e-05 1.7356 1.96378 4.16398 4.38613 6.01434Z" fill-rule="evenodd" clip-rule="evenodd" fill="url(#paint0_linear_0_681)"/>
+</g>
+<path id="Star" d="M3.97678 4.48376L2.38998 3.50458L3.19809 3.24949L2.51951 1.9276L4.08157 3.20795L5.24899 3.37015L5.40629 4.41654L6.80637 5.83868L5.34152 5.20504L5.03941 5.92177L3.97678 4.48376Z" fill-rule="evenodd" clip-rule="evenodd" fill="url(#paint1_linear_0_681)"/>
+</g>
+<defs>
+<filter id="filter0_d_0_681" x="8.10623e-05" y="9.15577e-05" width="8.77209" height="8.37022" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha"/>
+<feOffset dy="0.488854"/>
+<feColorMatrix type="matrix" values="0 0 0 0 1 0 0 0 0 1 0 0 0 0 1 0 0 0 0.436271 0"/>
+<feBlend mode="normal" in2="BackgroundImageFix" result="effect1_dropShadow_0_681"/>
+<feBlend mode="normal" in="SourceGraphic" in2="effect1_dropShadow_0_681" result="shape"/>
+</filter>
+<linearGradient id="paint0_linear_0_681" x1="4.81529" y1="6.17925" x2="6.47241" y2="3.96901" gradientUnits="userSpaceOnUse">
+<stop stop-color="#826C57"/>
+<stop offset="1" stop-color="#2E1D12"/>
+</linearGradient>
+<linearGradient id="paint1_linear_0_681" x1="2.83521" y1="2.05232" x2="3.06106" y2="5.24469" gradientUnits="userSpaceOnUse">
+<stop stop-color="#F4DBC5"/>
+<stop offset="1" stop-color="#312013"/>
+</linearGradient>
+</defs>
+</svg>

@@ -1,0 +1,12 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="303.373" height="83.5059" viewBox="0 0 303.373 83.5059" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="Top Reflection" filter="url(#filter0_f_0_329)">
+<path d="M274.698 28.6755H28.6755V54.8304H274.698V28.6755Z" fill-rule="evenodd" clip-rule="evenodd" fill="black" fill-opacity="0.01"/>
+</g>
+<defs>
+<filter id="filter0_f_0_329" x="0" y="0" width="303.373" height="83.5059" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feBlend mode="normal" in="SourceGraphic" in2="BackgroundImageFix" result="shape"/>
+<feGaussianBlur stdDeviation="14.3377" result="effect1_foregroundBlur_0_329"/>
+</filter>
+</defs>
+</svg>

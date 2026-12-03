@@ -1,0 +1,48 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="877.3" height="872.406" viewBox="0 0 877.3 872.406" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="Antenna">
+<path id="Band antenna right-top" d="M10.4544 300.21C7.50559 303.992 4.70044 308.168 3.57469 312.82L1.97887e-05 309.167C1.97887e-05 306.281 2.3093 302.104 6.84936 296.541L10.4544 300.21Z" fill="url(#paint0_linear_0_674)"/>
+<path id="Band antenna right-down" d="M535.036 838.979C529.8 844.983 527.137 849.704 526.715 852.965L522.567 848.841C522.567 845.676 525.309 840.933 530.996 834.934L535.036 838.979Z" fill="url(#paint1_linear_0_674)"/>
+<path id="Band antenna down" d="M651.127 850.75C654.039 856.047 656.154 864.37 655.476 868.054L650.26 872.406C650.345 867.167 648.535 858.578 645.989 854.995L651.127 850.75Z" fill="url(#paint2_linear_0_674)"/>
+<path id="Band antenna left-down" d="M873.731 557.146L877.3 560.838C876.165 560.838 872.84 560.562 871.463 561.959L867.108 557.364C869.579 556.464 872.446 556.469 873.731 557.146Z" fill="url(#paint3_linear_0_674)"/>
+<path id="Band antenna left-top" d="M350.042 19.0566L353.528 22.5459C352.447 22.1961 351.509 22.3463 350.715 22.9963L346.838 19.0566C347.802 18.4014 348.87 18.4014 350.042 19.0566Z" fill="url(#paint4_linear_0_674)"/>
+<path id="Band antenna top" d="M234.423 2.31199L229.955 5.92001C228.019 4.15703 225.035 2.94294 222.077 3.50179L226.273 0.0821706C229.286 -0.324103 232.355 0.837088 234.423 2.31199Z" fill="url(#paint5_linear_0_674)"/>
+</g>
+<defs>
+<linearGradient id="paint0_linear_0_674" x1="6.56599" y1="291.125" x2="-5.48178" y2="296.297" gradientUnits="userSpaceOnUse">
+<stop stop-color="#B39D86" stop-opacity="0.85525"/>
+<stop offset="0.0292003" stop-color="#6C5A47" stop-opacity="0.853448"/>
+<stop offset="0.0906676" stop-color="#AA937C" stop-opacity="0.85084"/>
+<stop offset="1" stop-color="#553A27" stop-opacity="0.811298"/>
+</linearGradient>
+<linearGradient id="paint1_linear_0_674" x1="530.398" y1="828.936" x2="516.377" y2="835.417" gradientUnits="userSpaceOnUse">
+<stop stop-color="#B39D86" stop-opacity="0.85525"/>
+<stop offset="0.0292003" stop-color="#6C5A47" stop-opacity="0.853448"/>
+<stop offset="0.0906676" stop-color="#AA937C" stop-opacity="0.85084"/>
+<stop offset="1" stop-color="#553A27" stop-opacity="0.811298"/>
+</linearGradient>
+<linearGradient id="paint2_linear_0_674" x1="645.272" y1="864.578" x2="658.126" y2="867.699" gradientUnits="userSpaceOnUse">
+<stop stop-color="#B39D86" stop-opacity="0.85525"/>
+<stop offset="0.0518867" stop-color="#6C5A47" stop-opacity="0.853448"/>
+<stop offset="0.0711957" stop-color="#AA937C" stop-opacity="0.85084"/>
+<stop offset="1" stop-color="#553A27" stop-opacity="0.811298"/>
+</linearGradient>
+<linearGradient id="paint3_linear_0_674" x1="872.283" y1="560.391" x2="873.429" y2="556.391" gradientUnits="userSpaceOnUse">
+<stop stop-color="#B39D86" stop-opacity="0.85525"/>
+<stop offset="0.0142553" stop-color="#6C5A47" stop-opacity="0.853448"/>
+<stop offset="0.148644" stop-color="#AA937C" stop-opacity="0.85084"/>
+<stop offset="1" stop-color="#553A27" stop-opacity="0.811298"/>
+</linearGradient>
+<linearGradient id="paint4_linear_0_674" x1="349.617" y1="21.3119" x2="350.613" y2="19.2343" gradientUnits="userSpaceOnUse">
+<stop stop-color="#B39D86" stop-opacity="0.85525"/>
+<stop offset="0.043074" stop-color="#6C5A47" stop-opacity="0.853448"/>
+<stop offset="0.291639" stop-color="#AA937C" stop-opacity="0.85084"/>
+<stop offset="1" stop-color="#553A27" stop-opacity="0.811298"/>
+</linearGradient>
+<linearGradient id="paint5_linear_0_674" x1="238.087" y1="3.08573" x2="236.995" y2="-2.83304" gradientUnits="userSpaceOnUse">
+<stop stop-color="#B39D86" stop-opacity="0.85525"/>
+<stop offset="0.0337127" stop-color="#6C5A47" stop-opacity="0.853448"/>
+<stop offset="0.148644" stop-color="#AA937C" stop-opacity="0.85084"/>
+<stop offset="1" stop-color="#553A27" stop-opacity="0.811298"/>
+</linearGradient>
+</defs>
+</svg>

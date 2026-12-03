@@ -1,0 +1,23 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="4.39917" height="69.4964" viewBox="0 0 4.39917 69.4964" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="Volume Up">
+<path id="Rectangle 9" d="M4.35026 8.47544C4.21867 5.23707 3.51046 0 3.51046 0H2.11646C0.938392 0 -0.00919254 0.942877 6.72914e-05 2.11783V67.3499C0.0092853 68.5196 1.47581 69.4962 2.65751 69.4962L3.87398 69.4951C3.93864 69.4653 4.19742 69.0854 4.36499 65.0096L4.39907 21.6182C4.3975 15.138 4.38878 10.2142 4.36726 9.03249L4.35026 8.47544Z" fill-rule="evenodd" clip-rule="evenodd" fill="url(#paint0_linear_0_698)"/>
+<mask id="mask0_0_698" style="mask-type:luminance" maskUnits="userSpaceOnUse" x="0" y="0" width="5" height="70">
+<path id="Rectangle 9_2" d="M4.35026 8.47544C4.21867 5.23707 3.51046 0 3.51046 0H2.11646C0.938392 0 -0.00919254 0.942877 6.72914e-05 2.11783V67.3499C0.0092853 68.5196 1.47581 69.4962 2.65751 69.4962L3.87398 69.4951C3.93864 69.4653 4.19742 69.0854 4.36499 65.0096L4.39907 21.6182C4.3975 15.138 4.38878 10.2142 4.36726 9.03249L4.35026 8.47544Z" fill-rule="evenodd" clip-rule="evenodd" fill="white"/>
+</mask>
+<g mask="url(#mask0_0_698)">
+<path id="Rectangle 10" d="M-1.41179 2.65975V-0.745276L-1.35032 -0.782343C-0.97914 -0.974569 0.948804 -1.51318 0.999476 8.00209L1.00049 59.3707C1.00049 68.3423 -0.0468514 69.5737 -0.457976 70.0724L-1.65973 67.7092C-0.194846 65.5493 0.0880131 62.9331 0.106349 58.9289L0.107344 12.6482C0.107344 7.56761 -0.991104 2.63822 -1.41179 2.65975Z" fill-rule="evenodd" clip-rule="evenodd" fill="#A99F80"/>
+</g>
+</g>
+<defs>
+<linearGradient id="paint0_linear_0_698" x1="0.0583142" y1="0.843542" x2="0.0583142" y2="68.4972" gradientUnits="userSpaceOnUse">
+<stop stop-color="#514D46"/>
+<stop offset="0.014816" stop-color="#EFE2C0"/>
+<stop offset="0.0329131" stop-color="#887A59"/>
+<stop offset="0.0515587" stop-color="#FDF0CE"/>
+<stop offset="0.92982" stop-color="#FAECCC"/>
+<stop offset="0.957707" stop-color="#584827"/>
+<stop offset="0.979319" stop-color="#DACBA8"/>
+<stop offset="1" stop-color="#59564C"/>
+</linearGradient>
+</defs>
+</svg>

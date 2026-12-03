@@ -1,0 +1,32 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="74.9295" height="77.7049" viewBox="0 0 74.9295 77.7049" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="Sim Card">
+<mask id="stroke0_0_531" fill="white">
+<path d="M72.7321 7.62939e-05C74.0628 7.62939e-05 76.9286 0.977694 72.7321 5.91675L5.01873 75.392C3.13333 77.1788 1.83693 78.0125 1.09083 77.6019C0.344717 77.1912 -0.18694 76.4911 0.0623239 74.5035C0.344717 72.2516 2.66769 69.4545 2.66769 69.4545L65.7396 4.21217C68.988 0.977694 70.6435 7.62939e-05 72.7321 7.62939e-05Z" fill-rule="evenodd" clip-rule="evenodd"/>
+</mask>
+<path id="Sim Card_2" d="M72.7321 7.62939e-05C74.0628 7.62939e-05 76.9286 0.977694 72.7321 5.91675L5.01873 75.392C3.13333 77.1788 1.83693 78.0125 1.09083 77.6019C0.344717 77.1912 -0.18694 76.4911 0.0623239 74.5035C0.344717 72.2516 2.66769 69.4545 2.66769 69.4545L65.7396 4.21217C68.988 0.977694 70.6435 7.62939e-05 72.7321 7.62939e-05Z" stroke-width="0.391083" stroke="#5B4C44" mask="url(#stroke0_0_531)"/>
+<path id="Oval" d="M4.63995 74.1115C6.18801 72.7736 7.44297 70.8811 7.44297 69.8846C7.44297 68.888 6.18801 69.081 4.63995 70.3157C3.09188 71.5504 1.83693 73.4429 1.83693 74.5427C1.83693 75.6425 3.09188 75.4494 4.63995 74.1115Z" fill-rule="evenodd" clip-rule="evenodd" fill="url(#paint0_linear_0_531)"/>
+<mask id="mask0_0_531" style="mask-type:luminance" maskUnits="userSpaceOnUse" x="1" y="69" width="7" height="7">
+<path id="Oval_2" d="M4.63995 74.1115C6.18801 72.7736 7.44297 70.8811 7.44297 69.8846C7.44297 68.888 6.18801 69.081 4.63995 70.3157C3.09188 71.5504 1.83693 73.4429 1.83693 74.5427C1.83693 75.6425 3.09188 75.4494 4.63995 74.1115Z" fill-rule="evenodd" clip-rule="evenodd" fill="white"/>
+</mask>
+<g mask="url(#mask0_0_531)">
+<path id="Oval Copy" d="M3.76274 74.1115C5.3108 72.7736 6.56576 70.8811 6.56576 69.8846C6.56576 68.888 5.3108 69.081 3.76274 70.3157C2.21467 71.5504 0.959717 73.4429 0.959717 74.5427C0.959717 75.6425 2.21467 75.4494 3.76274 74.1115Z" fill-rule="evenodd" clip-rule="evenodd" fill="url(#paint1_linear_0_531)"/>
+<path id="Oval Copy 8" opacity="0.69415" d="M3.76274 74.1115C5.3108 72.7736 6.56576 70.8811 6.56576 69.8846C6.56576 68.888 5.3108 69.081 3.76274 70.3157C2.21467 71.5504 0.959717 73.4429 0.959717 74.5427C0.959717 75.6425 2.21467 75.4494 3.76274 74.1115Z" fill-rule="evenodd" clip-rule="evenodd" fill="url(#paint2_linear_0_531)"/>
+</g>
+</g>
+<defs>
+<linearGradient id="paint0_linear_0_531" x1="3.98884" y1="69.1971" x2="0.83469" y2="76.4494" gradientUnits="userSpaceOnUse">
+<stop stop-color="#1A0900"/>
+<stop offset="1" stop-color="#B2967C"/>
+</linearGradient>
+<linearGradient id="paint1_linear_0_531" x1="0.959717" y1="69.2471" x2="0.959717" y2="75.2562" gradientUnits="userSpaceOnUse">
+<stop/>
+<stop offset="1" stop-color="white"/>
+</linearGradient>
+<linearGradient id="paint2_linear_0_531" x1="4.54439" y1="66.596" x2="-1.40724" y2="71.5444" gradientUnits="userSpaceOnUse">
+<stop stop-color="#1D0A00"/>
+<stop offset="0.347424" stop-color="#1D0A00"/>
+<stop offset="0.748013" stop-color="#0D0500"/>
+<stop offset="1" stop-color="#110601"/>
+</linearGradient>
+</defs>
+</svg>

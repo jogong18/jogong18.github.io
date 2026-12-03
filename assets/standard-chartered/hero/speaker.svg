@@ -1,0 +1,33 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="61.2625" height="5.89412" viewBox="0 0 61.2625 5.89412" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="Speaker ">
+<path id="Rectangle" d="M60.2901 0.00161367L0.972421 3.38381C0.435368 3.41443 0 3.87295 0 4.40795C0 4.94295 0.548771 5.92404 1.08582 5.89342L60.4035 2.51123C60.9405 2.48061 61.2625 1.44987 61.2625 0.914869C61.2625 0.37987 60.8271 -0.0290082 60.2901 0.00161367Z" fill-rule="evenodd" clip-rule="evenodd" fill="url(#paint0_linear_0_247)"/>
+<mask id="mask0_0_247" style="mask-type:alpha" maskUnits="userSpaceOnUse" x="0" y="0" width="62" height="6">
+<path id="Rectangle_2" d="M60.2901 0.00161367L0.972421 3.38381C0.435368 3.41443 0 3.87295 0 4.40795C0 4.94295 0.548771 5.92404 1.08582 5.89342L60.4035 2.51123C60.9405 2.48061 61.2625 1.44987 61.2625 0.914869C61.2625 0.37987 60.8271 -0.0290082 60.2901 0.00161367Z" fill-rule="evenodd" clip-rule="evenodd" fill="white"/>
+</mask>
+<g mask="url(#mask0_0_247)">
+<g id="Rectangle Copy" filter="url(#filter0_i_0_247)">
+<path d="M60.2901 0.00161367L0.972421 3.38381C0.435368 3.41443 0 3.87295 0 4.40795C0 4.94295 0.435368 5.35183 0.972421 5.32121L60.2901 1.93902C60.8271 1.90839 61.2625 1.44987 61.2625 0.914869C61.2625 0.37987 60.8271 -0.0290082 60.2901 0.00161367Z" fill-rule="evenodd" clip-rule="evenodd" fill="#333333"/>
+</g>
+</g>
+</g>
+<defs>
+<filter id="filter0_i_0_247" x="0" y="0" width="61.2625" height="7.43265" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feBlend mode="normal" in="SourceGraphic" in2="BackgroundImageFix" result="shape"/>
+<feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha"/>
+<feOffset dy="2.10982"/>
+<feGaussianBlur stdDeviation="1.58237"/>
+<feComposite in2="hardAlpha" operator="arithmetic" k2="-1" k3="1"/>
+<feColorMatrix type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0.696596 0"/>
+<feBlend mode="normal" in2="shape" result="effect1_innerShadow_0_247"/>
+</filter>
+<linearGradient id="paint0_linear_0_247" x1="0.296694" y1="12.6801" x2="62.5365" y2="10.0428" gradientUnits="userSpaceOnUse">
+<stop/>
+<stop offset="0.0622274" stop-color="#464545"/>
+<stop offset="0.946563" stop-color="#494949" stop-opacity="0.975384"/>
+<stop offset="0.95945" stop-color="#686767" stop-opacity="0.975025"/>
+<stop offset="0.968355" stop-color="#393939" stop-opacity="0.98051"/>
+<stop offset="1"/>
+</linearGradient>
+</defs>
+</svg>

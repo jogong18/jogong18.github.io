@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:ns2="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" id="svg2" version="1.1" viewBox="0 0 90.857143 90.857143" height="600" width="600">
+  <metadata id="metadata27">
+    <rdf:RDF>
+      <ns2:Work rdf:about="">
+        <dc:format>image/svg+xml</dc:format>
+        <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage" />
+        <dc:title />
+      </ns2:Work>
+    </rdf:RDF>
+  </metadata>
+  <defs id="defs25" />
+  
+  <desc id="desc6">Created with Sketch.</desc>
+  <g style="fill:none;fill-rule:evenodd;stroke:none;stroke-width:1" transform="scale(1.7142857,1.7142857)" id="BMW-logo-grey-fallback-53px">
+    <g id="BMW-logo">
+      <g id="BMW-logo-fallback">
+        <g id="BMW_Grey-Colour_RGB-2">
+          <g style="fill-rule:nonzero" id="BMW_Grey-Colour_RGB">
+            <g id="g3375">
+              <g transform="translate(45.933338,1.7666669)" id="g3381">
+                <g style="fill:none;fill-rule:nonzero;stroke:none;stroke-width:1" id="g3355" transform="translate(-45.93334,-1.7666667)">
+                  <path id="path21" style="fill:#737373" d="m 42.203702,26.5 c 0,8.678608 -7.025096,15.703704 -15.703702,15.703704 L 26.5,26.5 l 15.703702,0 z M 26.5,10.796296 26.5,26.5 l -15.703702,0 c 0,-8.678608 7.025095,-15.703704 15.703702,-15.703704 z" />
+                </g>
+                <path id="path21-3" style="fill:#ffffff;fill-rule:nonzero;stroke:none;stroke-width:1" d="m -19.433337,9.0296313 c 8.678608,0 15.7037024,7.0250957 15.7037024,15.7037027 l -15.7037024,0 0,-15.7037027 z m -15.703705,15.7037027 15.703705,0 0,15.703702 c -8.678609,0 -15.703705,-7.025095 -15.703705,-15.703702 z" />
+              </g>
+            </g>
+            </g>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
