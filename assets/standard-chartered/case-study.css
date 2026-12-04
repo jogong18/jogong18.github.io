@@ -125,7 +125,7 @@ a:focus-visible { outline: 2px solid #9fd2ff; outline-offset: 5px; }
 }
 
 .sc-hero, .sc-cem {
-  --hero-photo: url("./hero/frame35981-bg.png");
+  --hero-photo: url("./hero/frame35981-bg.webp");
   --hero-height: calc(1080 * var(--sc-unit));
   --hero-photo-size: 100.78% calc(var(--hero-height) * 1.89464);
 }
@@ -161,7 +161,7 @@ a:focus-visible { outline: 2px solid #9fd2ff; outline-offset: 5px; }
   content: "";
   position: absolute;
   inset: 0;
-  background: url("./hero/frame35981-podium.png") center top / var(--hero-photo-size) no-repeat;
+  background: url("./hero/frame35981-podium.webp") center top / var(--hero-photo-size) no-repeat;
 }
 
 .hero-content {
