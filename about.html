@@ -7,36 +7,10 @@
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
-      href="https://fonts.googleapis.com/css2?family=Crimson+Text:wght@400&family=DM+Sans:opsz,wght@9..40,400;9..40,600;9..40,700&family=IBM+Plex+Mono&family=WindSong&display=swap"
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;600;700&family=IBM+Plex+Mono&family=WindSong&display=swap"
       rel="stylesheet"
     />
-    <script src="https://cdn.tailwindcss.com"></script>
-    <script>
-      tailwind.config = {
-        theme: {
-          extend: {
-            colors: {
-              pine: '#121c18',
-              edge: '#466052',
-              label: '#b4dfcb',
-              cream: '#f0eee2',
-              cream2: '#f6efdf',
-              muted: '#bdccc3',
-              card: '#19382d',
-              about: '#14282c',
-              exp: '#122722',
-              footer: '#0a0a0a',
-            },
-            fontFamily: {
-              script: ['"WindSong"', 'cursive'],
-              serif: ['"Crimson Text"', 'Georgia', 'serif'],
-              sans: ['"DM Sans"', 'system-ui', 'sans-serif'],
-              mono: ['"IBM Plex Mono"', 'monospace'],
-            },
-          },
-        },
-      };
-    </script>
+    <link rel="stylesheet" href="./assets/css/tailwind-about.css" />
     <style id="about-reveal-css">
       @media (prefers-reduced-motion: no-preference) {
         [data-about-reveal] { --about-reveal-rise: 8px; }
@@ -60,6 +34,35 @@
     </style>
 <style>
 a.nav-disabled{pointer-events:none;cursor:not-allowed;opacity:.4;text-decoration:none}
+.experience-scroll{scrollbar-width:none;-ms-overflow-style:none;-webkit-mask-image:linear-gradient(90deg,#000 calc(100% - 28px),transparent 100%);mask-image:linear-gradient(90deg,#000 calc(100% - 28px),transparent 100%)}
+.experience-scroll::-webkit-scrollbar{display:none;width:0;height:0}
+.timeline-arrow{display:grid;place-items:center;width:28px;height:28px;padding:0;border:1px solid rgba(166,197,180,.38);border-radius:999px;background:rgba(255,255,255,.02);color:#b4dfcb;cursor:pointer;transition:background .2s,border-color .2s,opacity .2s}
+.timeline-arrow:hover:not(:disabled){background:rgba(166,197,180,.16);border-color:rgba(166,197,180,.65)}
+.timeline-arrow:focus-visible{outline:2px solid #b4dfcb;outline-offset:3px}
+.timeline-arrow:disabled{opacity:.32;cursor:default}
+.about-portrait-card::after{content:"";position:absolute;inset:0;z-index:2;border:1px solid rgba(228,240,229,.16);border-radius:inherit;pointer-events:none}
+.about-pair-content{margin-top:24px;text-align:left;min-height:clamp(44px,3.68vw,60px)}
+.about-practice-stat{display:flex;align-items:baseline;gap:12px}
+.about-talk-center{display:flex;align-items:center}
+.about-practice-number{font-family:WindSong,cursive;font-size:clamp(38px,3.2vw,52px);line-height:1.15}
+.about-pair-detail{margin-top:14px}
+.about-contact-links a{min-height:36px;gap:10px}
+.about-contact-links img{width:16px;height:16px}
+#about .process-step{font-size:clamp(13px,1vw,15px);font-weight:400;line-height:1.35}
+#about .process-caption{font-size:12px;line-height:1.4}
+@media(min-width:640px){
+  .about-pair-content{margin-top:26px}
+  #about article[aria-labelledby="practice-label"]{min-height:250px}
+}
+@media(min-width:1280px){
+  #about .about-portrait-card{min-height:660px}
+  #about .about-portrait-card > img:first-child{height:498px}
+  #about .about-portrait-card > div[aria-hidden="true"]{height:499px}
+  #about .about-portrait-card > div > p{margin-top:358px}
+  #about article[aria-labelledby="practice-label"]{min-height:272px}
+  #about article[aria-labelledby="process-label"]{min-height:372px}
+  #about article[aria-labelledby="process-label"] > ol{margin-top:52px}
+}
 </style>
 </head>
   <body class="bg-pine font-sans text-cream antialiased [color-scheme:dark] [&_a:focus-visible]:outline [&_a:focus-visible]:outline-2 [&_a:focus-visible]:outline-offset-4 [&_a:focus-visible]:outline-label">
@@ -75,7 +78,7 @@ a.nav-disabled{pointer-events:none;cursor:not-allowed;opacity:.4;text-decoration
 
     <main class="mx-auto w-[calc(100%-32px)] max-w-[1654px] pb-[80px] pt-[104px] sm:w-[calc(100%-64px)] sm:pb-[144px] sm:pt-[144px] xl:w-[86.145833%] xl:pb-[229px] xl:pt-[166px]">
       <section id="about" aria-label="About Jo Gong" class="grid scroll-mt-28 gap-[16px] sm:grid-cols-2 xl:grid-cols-[minmax(0,818fr)_minmax(0,400fr)_minmax(0,400fr)] xl:gap-x-[17px]">
-        <article class="relative isolate overflow-hidden rounded-[25px] bg-about p-5 ring-1 ring-inset ring-edge sm:col-span-2 sm:p-7 xl:col-span-1 xl:row-span-2 xl:min-h-[772px]">
+        <article class="about-portrait-card relative isolate overflow-hidden rounded-[25px] bg-about p-5 sm:col-span-2 sm:p-7 xl:col-span-1 xl:row-span-2 xl:min-h-[772px]">
           <img fetchpriority="high" src="./assets/About/portrait-figma.webp" alt="Jo Gong portrait" class="pointer-events-none absolute left-1/2 top-0 h-[260px] w-auto max-w-none -translate-x-1/2 object-contain saturate-[0.9] [mask-image:linear-gradient(to_right,transparent_0%,black_28%,black_70%,transparent_100%)] sm:h-[330px] xl:h-[558px]" />
           <div aria-hidden="true" class="pointer-events-none absolute inset-x-0 top-0 h-[261px] bg-[linear-gradient(180deg,rgba(20,40,44,.85)_0%,rgba(20,40,44,.15)_8%,transparent_20%,transparent_46%,rgba(20,40,44,.24)_64%,rgba(20,40,44,.78)_79%,rgba(20,40,44,.98)_91%,#14282c_100%)] sm:h-[331px] xl:h-[559px]"></div>
           <img fetchpriority="high" src="./assets/About/about-portrait-atmosphere.webp" alt="" class="pointer-events-none absolute inset-0 h-full w-full object-fill" />
@@ -95,11 +98,11 @@ a.nav-disabled{pointer-events:none;cursor:not-allowed;opacity:.4;text-decoration
             <span aria-hidden="true" class="h-[7px] w-[7px] shrink-0 rounded-full bg-label"></span>
             DESIGN PRACTICE
           </h2>
-          <div class="mt-10 flex items-end gap-4 xl:mt-[68px] xl:gap-[30px]">
-            <span class="font-serif text-[88px] leading-[74px] text-cream2 xl:text-[clamp(86px,6.25vw,120px)]">10+</span>
-            <span class="translate-y-[6px] text-[20px] leading-[31px] text-cream xl:text-[24px]">years</span>
+          <div class="about-pair-content about-practice-stat">
+            <span class="about-practice-number text-cream2">10+</span>
+            <span class="text-[16px] leading-5 text-cream">years</span>
           </div>
-          <p class="mt-[38px] text-[16px] leading-[21px] text-muted xl:mt-[53px]">
+          <p class="about-pair-detail text-[14px] leading-[21px] text-muted" style="padding-top:6.5px">
             Consumer apps, business apps,<br />and enterprise SaaS
           </p>
         </article>
@@ -109,14 +112,14 @@ a.nav-disabled{pointer-events:none;cursor:not-allowed;opacity:.4;text-decoration
             <span aria-hidden="true" class="h-[7px] w-[7px] shrink-0 rounded-full bg-label"></span>
             CONTACT
           </h2>
-          <p class="mt-[25px] font-serif text-[38px] leading-[58px] text-cream2 xl:text-[46px]">Let’s talk.</p>
-          <div class="mt-[27px]">
-            <a class="flex min-h-[58px] items-center gap-3 break-all text-[15px] leading-[21px] text-cream transition hover:text-white min-[1480px]:gap-[18px] xl:text-[16px]" href="mailto:gongjun18@gmail.com">
-              <img loading="lazy" decoding="async" src="./assets/About/about-contact-email.webp" alt="" class="h-[27.5px] w-[27.5px] shrink-0" />
-              gongjun18@gmail.com
+          <p class="about-pair-content about-talk-center font-sans text-cream2" style="font-size:clamp(26px,2vw,32px);line-height:1.15">Let’s talk.</p>
+          <div class="about-pair-detail about-contact-links">
+            <a class="flex min-h-[58px] items-center gap-3 font-mono text-[14px] leading-[20px] text-cream transition hover:text-white min-[1480px]:gap-[18px]" href="mailto:gongjun18@gmail.com">
+              <img loading="lazy" decoding="async" src="./assets/About/about-contact-email.webp" alt="" class="shrink-0" />
+              <span style="overflow-wrap:anywhere">gongjun18@gmail.com</span>
             </a>
-            <a class="flex min-h-[58px] items-center gap-3 text-[15px] leading-[21px] text-cream transition hover:text-white min-[1480px]:gap-[18px] xl:text-[16px]" href="tel:+8618116265672">
-              <img loading="lazy" decoding="async" src="./assets/About/about-contact-phone.webp" alt="" class="h-[27.5px] w-[27.5px] shrink-0" />
+            <a class="flex min-h-[58px] items-center gap-3 font-mono text-[14px] leading-[20px] text-cream transition hover:text-white min-[1480px]:gap-[18px]" href="tel:+8618116265672">
+              <img loading="lazy" decoding="async" src="./assets/About/about-contact-phone.webp" alt="" class="shrink-0" />
               +86 18116265672
             </a>
           </div>
@@ -130,39 +133,50 @@ a.nav-disabled{pointer-events:none;cursor:not-allowed;opacity:.4;text-decoration
           <ol class="mt-8 grid grid-cols-2 gap-x-4 gap-y-6 sm:grid-cols-4 xl:mt-[87px] xl:gap-x-[23px]">
             <li class="min-w-0 text-center">
               <img loading="lazy" decoding="async" src="./assets/About/about-process-understand.webp" width="347" height="345" alt="" class="mx-auto aspect-square w-full max-w-[174px] object-contain" />
-              <p class="mt-3 font-serif text-[22px] leading-[36px] text-cream2 sm:text-[clamp(22px,1.46vw,28px)] xl:mt-[18px]">Understand</p>
-              <p class="mt-1 text-[14px] leading-5 text-muted">People &amp; context</p>
+              <p class="process-step mt-3 font-sans text-cream2 xl:mt-[18px]">Understand</p>
+              <p class="process-caption mt-1 text-muted">People &amp; context</p>
             </li>
             <li class="min-w-0 text-center">
               <img loading="lazy" decoding="async" src="./assets/About/about-process-explore.webp" width="347" height="345" alt="" class="mx-auto aspect-square w-full max-w-[174px] object-contain" />
-              <p class="mt-3 font-serif text-[22px] leading-[36px] text-cream2 sm:text-[clamp(22px,1.46vw,28px)] xl:mt-[18px]">Explore</p>
-              <p class="mt-1 text-[14px] leading-5 text-muted">Ideas &amp; directions</p>
+              <p class="process-step mt-3 font-sans text-cream2 xl:mt-[18px]">Explore</p>
+              <p class="process-caption mt-1 text-muted">Ideas &amp; directions</p>
             </li>
             <li class="min-w-0 text-center">
               <img loading="lazy" decoding="async" src="./assets/About/about-process-prototype.webp" width="347" height="345" alt="" class="mx-auto aspect-square w-full max-w-[174px] object-contain" />
-              <p class="mt-3 font-serif text-[22px] leading-[36px] text-cream2 sm:text-[clamp(22px,1.46vw,28px)] xl:mt-[18px]">Prototype</p>
-              <p class="mt-1 text-[14px] leading-5 text-muted">Make it tangible</p>
+              <p class="process-step mt-3 font-sans text-cream2 xl:mt-[18px]">Prototype</p>
+              <p class="process-caption mt-1 text-muted">Make it tangible</p>
             </li>
             <li class="min-w-0 text-center">
               <img loading="lazy" decoding="async" src="./assets/About/about-process-refine.webp" width="347" height="345" alt="" class="mx-auto aspect-square w-full max-w-[174px] object-contain" />
-              <p class="mt-3 font-serif text-[22px] leading-[36px] text-cream2 sm:text-[clamp(22px,1.46vw,28px)] xl:mt-[18px]">Refine</p>
-              <p class="mt-1 text-[14px] leading-5 text-muted">Test &amp; improve</p>
+              <p class="process-step mt-3 font-sans text-cream2 xl:mt-[18px]">Refine</p>
+              <p class="process-caption mt-1 text-muted">Test &amp; improve</p>
             </li>
           </ol>
         </article>
       </section>
 
       <section id="work" aria-labelledby="experience-label" class="relative mt-8 overflow-hidden rounded-[25px] bg-exp bg-[radial-gradient(ellipse_28%_23%_at_15%_98%,rgba(181,140,81,.32),rgba(146,123,79,.17)_48%,transparent),radial-gradient(ellipse_48%_35%_at_52%_81%,rgba(163,139,88,.16),rgba(163,139,88,.10)_42%,transparent),radial-gradient(ellipse_40%_46%_at_86%_5%,rgba(56,106,120,.39),rgba(47,86,98,.20)_53%,transparent),radial-gradient(ellipse_38%_55%_at_14%_29%,rgba(63,135,145,.46),rgba(50,114,123,.27)_48%,transparent)] px-5 py-[30px] ring-1 ring-inset ring-edge sm:mt-10 sm:px-[36px] xl:mt-[60px] xl:min-h-[569px]">
-        <h2 id="experience-label" class="flex items-center gap-[11px] font-mono text-[14px] font-normal leading-[22px] text-label">
-          <span aria-hidden="true" class="h-[7px] w-[7px] shrink-0 rounded-full bg-label"></span>
-          EXPERIENCE
-        </h2>
-        <div class="relative z-10 mt-[30px] grid gap-x-[33px] gap-y-8 sm:grid-cols-2 xl:grid-cols-4">
+        <div class="flex items-center justify-between">
+          <h2 id="experience-label" class="flex items-center gap-[11px] font-mono text-[14px] font-normal leading-[22px] text-label">
+            <span aria-hidden="true" class="h-[7px] w-[7px] shrink-0 rounded-full bg-label"></span>
+            EXPERIENCE
+          </h2>
+          <div class="flex gap-2" aria-label="Experience timeline controls">
+            <button type="button" class="timeline-arrow" data-dir="-1" aria-label="Previous roles">
+              <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 18l-6-6 6-6"/></svg>
+            </button>
+            <button type="button" class="timeline-arrow" data-dir="1" aria-label="Next roles">
+              <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 18l6-6-6-6"/></svg>
+            </button>
+          </div>
+        </div>
+        <div class="experience-scroll relative z-10 mt-[30px] overflow-x-auto pb-2">
+          <div class="relative grid min-w-[900px] grid-cols-1 gap-x-[33px] gap-y-8 pl-1 sm:grid-cols-2 xl:min-w-[1520px] xl:grid-cols-5">
           <div class="relative">
             <span aria-hidden="true" class="absolute -left-1 top-[91px] hidden h-2 w-2 rounded-full bg-[#abd4c1] xl:block"></span>
             <h3 class="text-left font-serif text-[30px] leading-[1.3] text-[#abd4c1] xl:text-[clamp(32px,2.292vw,44px)] xl:leading-[74px]">2016–18</h3>
             <div class="mt-3 border-t border-label/25 pt-3 xl:mt-[42.7px] xl:border-0 xl:pt-0">
-              <p class="text-left font-serif text-[24px] leading-[1.3] text-[#f4eee0] xl:text-[clamp(24px,1.563vw,30px)]">italki</p>
+              <p class="text-left font-sans text-[#f4eee0]" style="font-size:18px;line-height:1.3">italki</p>
               <p class="mt-[7px] text-[14px] leading-[22px] text-[#dae6dd] xl:text-[clamp(14px,.886vw,17px)]">User Experience</p>
               <p class="mt-[7px] text-[13px] leading-[18px] text-[#b0c6be] xl:text-[14px]">Aug 2016 – Dec 2018 · Fixed term</p>
             </div>
@@ -172,12 +186,12 @@ a.nav-disabled{pointer-events:none;cursor:not-allowed;opacity:.4;text-decoration
             <h3 class="text-left font-serif text-[30px] leading-[1.3] text-[#abd4c1] xl:text-[clamp(32px,2.292vw,44px)] xl:leading-[74px]">2019</h3>
             <div class="mt-3 border-t border-label/25 pt-3 xl:mt-[42.7px] xl:border-0 xl:pt-0 space-y-6 xl:space-y-[27.7px]">
               <div>
-                <p class="text-left font-serif text-[24px] leading-[1.3] text-[#f4eee0] xl:text-[clamp(24px,1.563vw,30px)]">AWB Health Management</p>
+                <p class="text-left font-sans text-[#f4eee0]" style="font-size:18px;line-height:1.3">AWB Health Management</p>
                 <p class="mt-[7px] text-[14px] leading-[22px] text-[#dae6dd] xl:text-[clamp(14px,.886vw,17px)]">Product Designer</p>
                 <p class="mt-[7px] text-[13px] leading-[18px] text-[#b0c6be] xl:text-[14px]">Apr 2019 – Jul 2019 · Freelance</p>
               </div>
               <div>
-                <p class="text-left font-serif text-[24px] leading-[1.3] text-[#f4eee0] xl:text-[clamp(24px,1.563vw,30px)]">Anghami</p>
+                <p class="text-left font-sans text-[#f4eee0]" style="font-size:18px;line-height:1.3">Anghami</p>
                 <p class="mt-[7px] text-[14px] leading-[22px] text-[#dae6dd] xl:text-[clamp(14px,.886vw,17px)]">Product Designer</p>
                 <p class="mt-[7px] text-[13px] leading-[18px] text-[#b0c6be] xl:text-[14px]">Aug 2019 – Oct 2019 · Freelance</p>
               </div>
@@ -188,17 +202,17 @@ a.nav-disabled{pointer-events:none;cursor:not-allowed;opacity:.4;text-decoration
             <h3 class="text-left font-serif text-[30px] leading-[1.3] text-[#abd4c1] xl:text-[clamp(32px,2.292vw,44px)] xl:leading-[74px]">2019–21</h3>
             <div class="mt-3 border-t border-label/25 pt-3 xl:mt-[42.7px] xl:border-0 xl:pt-0 space-y-6 xl:space-y-[27.7px]">
               <div>
-                <p class="text-left font-serif text-[24px] leading-[1.3] text-[#f4eee0] xl:text-[clamp(24px,1.563vw,30px)]">Porsche</p>
+                <p class="text-left font-sans text-[#f4eee0]" style="font-size:18px;line-height:1.3">Porsche</p>
                 <p class="mt-[7px] text-[14px] leading-[22px] text-[#dae6dd] xl:text-[clamp(14px,.886vw,17px)]">Senior UX/UI Designer</p>
                 <p class="mt-[7px] text-[13px] leading-[18px] text-[#b0c6be] xl:text-[14px]">Nov 2019 – Mar 2020 · Contract</p>
               </div>
               <div>
-                <p class="text-left font-serif text-[24px] leading-[1.3] text-[#f4eee0] xl:text-[clamp(24px,1.563vw,30px)]">BMW</p>
+                <p class="text-left font-sans text-[#f4eee0]" style="font-size:18px;line-height:1.3">BMW</p>
                 <p class="mt-[7px] text-[14px] leading-[22px] text-[#dae6dd] xl:text-[clamp(14px,.886vw,17px)]">Senior UX/UI Designer</p>
                 <p class="mt-[7px] text-[13px] leading-[18px] text-[#b0c6be] xl:text-[14px]">Mar 2020 – Oct 2020 · Contract</p>
               </div>
               <div>
-                <p class="text-left font-serif text-[24px] leading-[1.3] text-[#f4eee0] xl:text-[clamp(24px,1.563vw,30px)]">Boehringer Ingelheim</p>
+                <p class="text-left font-sans text-[#f4eee0]" style="font-size:18px;line-height:1.3">Boehringer Ingelheim</p>
                 <p class="mt-[7px] text-[14px] leading-[22px] text-[#dae6dd] xl:text-[clamp(14px,.886vw,17px)]">Senior Product Designer</p>
                 <p class="mt-[7px] text-[13px] leading-[18px] text-[#b0c6be] xl:text-[14px]">Nov 2020 – May 2021 · Contract</p>
               </div>
@@ -208,17 +222,27 @@ a.nav-disabled{pointer-events:none;cursor:not-allowed;opacity:.4;text-decoration
             <span aria-hidden="true" class="absolute -left-1 top-[91px] hidden h-2 w-2 rounded-full bg-[#abd4c1] xl:block"></span>
             <h3 class="text-left font-serif text-[30px] leading-[1.3] text-[#abd4c1] xl:text-[clamp(32px,2.292vw,44px)] xl:leading-[74px]">2021–25</h3>
             <div class="mt-3 border-t border-label/25 pt-3 xl:mt-[42.7px] xl:border-0 xl:pt-0">
-              <p class="text-left font-serif text-[24px] leading-[1.3] text-[#f4eee0] xl:text-[clamp(24px,1.563vw,30px)]">Standard Chartered Bank</p>
-              <p class="mt-[7px] text-[14px] leading-[22px] text-[#dae6dd] xl:text-[clamp(14px,.886vw,17px)]">Senior Digital Experience Design Lead</p>
-              <p class="mt-[7px] text-[13px] leading-[18px] text-[#b0c6be] xl:text-[14px]">May 2021 – 2025 · Permanent</p>
+              <p class="text-left font-sans text-[#f4eee0]" style="font-size:18px;line-height:1.3">Standard Chartered Bank</p>
+              <p class="mt-[7px] whitespace-nowrap text-[14px] leading-[22px] text-[#dae6dd] xl:text-[clamp(14px,.886vw,17px)]">Senior Digital Experience Design Lead</p>
+              <p class="mt-[7px] text-[13px] leading-[18px] text-[#b0c6be] xl:text-[14px]">May 2021 – Oct 2025 · Permanent</p>
             </div>
           </div>
+          <div class="relative">
+            <span aria-hidden="true" class="absolute -left-1 top-[91px] hidden h-2 w-2 rounded-full bg-[#abd4c1] xl:block"></span>
+            <h3 class="text-left font-serif text-[30px] leading-[1.3] text-[#abd4c1] xl:text-[clamp(32px,2.292vw,44px)] xl:leading-[74px]">2025</h3>
+            <div class="mt-3 border-t border-label/25 pt-3 xl:mt-[42.7px] xl:border-0 xl:pt-0">
+              <p class="text-left font-sans text-[#f4eee0]" style="font-size:18px;line-height:1.3">Gate</p>
+              <p class="mt-[7px] text-[14px] leading-[22px] text-[#dae6dd] xl:text-[clamp(14px,.886vw,17px)]">Senior Product Designer</p>
+              <p class="mt-[7px] text-[13px] leading-[18px] text-[#b0c6be] xl:text-[14px]">Nov 2025 – Present · Permanent</p>
+            </div>
+          </div>
+          <div aria-hidden="true" class="pointer-events-none absolute left-1 right-0 top-[94.7px] hidden h-[1.4px] bg-[#a6c5b4]/[0.42] xl:block"></div>
+          </div>
         </div>
-        <div aria-hidden="true" class="pointer-events-none absolute left-[36px] right-[36px] top-[176.7px] hidden h-[1.4px] bg-[#a6c5b4]/[0.42] xl:block"></div>
       </section>
 
       <section class="mt-8 grid gap-[17px] sm:mt-10 lg:grid-cols-2 xl:mt-[60px]">
-        <article aria-labelledby="education-label" class="rounded-[25px] bg-[#0d2522] bg-[url('./assets/About/education-bg.webp')] bg-cover bg-center p-5 ring-1 ring-inset ring-edge sm:p-[37.4px] xl:min-h-[427px]">
+        <article aria-labelledby="education-label" style="background-image:url('./assets/About/education-bg.webp')" class="rounded-[25px] bg-[#0d2522] bg-cover bg-center p-5 ring-1 ring-inset ring-edge sm:p-[37.4px] xl:min-h-[427px]">
           <h2 id="education-label" class="flex items-center gap-[11px] font-mono text-[14px] font-normal leading-[22px] text-label">
             <span aria-hidden="true" class="h-[7px] w-[7px] shrink-0 rounded-full bg-label"></span>
             EDUCATION
@@ -226,23 +250,23 @@ a.nav-disabled{pointer-events:none;cursor:not-allowed;opacity:.4;text-decoration
           <div class="mt-7 space-y-[29px]">
             <div class="relative pl-[14px] before:absolute before:left-0 before:top-[6.5px] before:h-[5px] before:w-[5px] before:rounded-full before:bg-label">
               <p class="font-mono text-[14px] leading-[18px] text-label">2004–2008</p>
-              <h3 class="mt-[6px] text-[22px] font-semibold leading-[29px] text-cream">University of Dayton</h3>
-              <p class="mt-[6px] text-[16.5px] leading-[22px] text-muted">Industrial Design &amp; Automation</p>
+              <h3 class="mt-[6px] font-normal text-cream" style="font-size:18px;line-height:24px">University of Dayton</h3>
+              <p class="mt-[6px] text-[16px] leading-[22px] text-muted">Industrial Design &amp; Automation</p>
             </div>
             <div class="relative pl-[14px] before:absolute before:left-0 before:top-[6.5px] before:h-[5px] before:w-[5px] before:rounded-full before:bg-label">
               <p class="font-mono text-[14px] leading-[18px] text-label">2017</p>
-              <h3 class="mt-[6px] text-[22px] font-semibold leading-[29px] text-cream">General Assembly</h3>
-              <p class="mt-[6px] text-[16.5px] leading-[22px] text-muted">UX/UI Design</p>
+              <h3 class="mt-[6px] font-normal text-cream" style="font-size:18px;line-height:24px">General Assembly</h3>
+              <p class="mt-[6px] text-[16px] leading-[22px] text-muted">UX/UI Design</p>
             </div>
             <div class="relative pl-[14px] before:absolute before:left-0 before:top-[6.5px] before:h-[5px] before:w-[5px] before:rounded-full before:bg-label">
               <p class="font-mono text-[14px] leading-[18px] text-label">2019</p>
-              <h3 class="mt-[6px] text-[22px] font-semibold leading-[29px] text-cream">Le Wagon</h3>
-              <p class="mt-[6px] text-[16.5px] leading-[22px] text-muted">Full-stack Developer Program</p>
+              <h3 class="mt-[6px] font-normal text-cream" style="font-size:18px;line-height:24px">Le Wagon</h3>
+              <p class="mt-[6px] text-[16px] leading-[22px] text-muted">Full-stack Developer Program</p>
             </div>
           </div>
         </article>
 
-        <article aria-labelledby="tools-label" class="rounded-[25px] bg-[#07110e] bg-[url('./assets/About/toolstack-bg.webp')] bg-cover bg-center p-5 ring-1 ring-inset ring-edge sm:px-9 sm:py-[30px] xl:min-h-[427px]">
+        <article aria-labelledby="tools-label" style="background-image:url('./assets/About/toolstack-bg.webp')" class="rounded-[25px] bg-[#07110e] bg-cover bg-center p-5 ring-1 ring-inset ring-edge sm:px-9 sm:py-[30px] xl:min-h-[427px]">
           <h2 id="tools-label" class="flex items-center gap-[11px] font-mono text-[14px] font-normal leading-[22px] text-label">
             <span aria-hidden="true" class="h-[7px] w-[7px] shrink-0 rounded-full bg-label"></span>
             TOOL STACK
@@ -365,6 +389,45 @@ a.nav-disabled{pointer-events:none;cursor:not-allowed;opacity:.4;text-decoration
         });
       }
     })();
+    </script>
+    <script>
+      (function () {
+        var scroller = document.querySelector('.experience-scroll');
+        if (!scroller) return;
+        var arrows = document.querySelectorAll('.timeline-arrow');
+        function scrollState() {
+          var max = scroller.scrollWidth - scroller.clientWidth;
+          return {
+            max: max,
+            left: scroller.scrollLeft > 1,
+            right: scroller.scrollLeft < max - 1
+          };
+        }
+        function updateMask() {
+          var state = scrollState();
+          var stops = [state.left ? 'transparent 0,#000 28px' : '#000 0'];
+          stops.push(state.right ? '#000 calc(100% - 28px),transparent 100%' : '#000 100%');
+          var gradient = 'linear-gradient(90deg,' + stops.join(',') + ')';
+          scroller.style.webkitMaskImage = gradient;
+          scroller.style.maskImage = gradient;
+          arrows.forEach(function (button) {
+            button.disabled = Number(button.dataset.dir) < 0 ? !state.left : !state.right;
+          });
+        }
+        arrows.forEach(function (button) {
+          button.addEventListener('click', function () {
+            var grid = scroller.firstElementChild;
+            var step = grid.children[1].offsetLeft - grid.children[0].offsetLeft;
+            scroller.scrollBy({
+              left: Number(button.dataset.dir) * step,
+              behavior: 'smooth'
+            });
+          });
+        });
+        scroller.addEventListener('scroll', updateMask, { passive: true });
+        window.addEventListener('resize', updateMask);
+        updateMask();
+      })();
     </script>
   </body>
 </html>
