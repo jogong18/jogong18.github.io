@@ -77,7 +77,7 @@
         filter: none;
       }
       .logo-slot.logo-slot-gate svg {
-        transform: scale(0.8);
+        transform: scale(0.7);
         transform-origin: center;
       }
     
@@ -174,6 +174,32 @@
       padding: clamp(90px, 11.4vw, 212px) 24px 0;
     }
     .portfolio-editor > div { max-width: 896px; }
+    @media (max-width: 767px) {
+      .portfolio-editor-bar {
+        display: grid;
+        grid-template-columns: auto minmax(0, 1fr) auto;
+        column-gap: 8px;
+      }
+      .portfolio-editor-title {
+        position: static;
+        translate: none;
+        transform: none;
+        text-align: center;
+        font-size: 13px;
+      }
+    }
+    @media (max-width: 399px) {
+      .portfolio-editor-bar { column-gap: 6px; padding-inline: 10px; }
+      .portfolio-editor-bar > :first-child { gap: 5px; }
+      .portfolio-editor-bar > :first-child span { width: 9px; height: 9px; }
+      .portfolio-editor-title { white-space: nowrap; font-size: 12px; letter-spacing: .06em; }
+      .portfolio-editor-file { white-space: nowrap; padding-inline: 7px; }
+    }
+    .portfolio-crew { display: block; width: min(88%, 450px); }
+    .portfolio-crew img { display: block; width: 100%; height: auto; }
+    @media (min-width: 768px) {
+      .portfolio-crew { width: min(88%, 548px); }
+    }
     .portfolio-code { min-height: 282px; }
     @media (max-width: 760px) {
       .selected-artifacts { padding-top: 48px; }
@@ -298,16 +324,16 @@ a.nav-disabled{pointer-events:none;cursor:not-allowed;opacity:.4;text-decoration
           class="overflow-hidden rounded-xl border border-black/20 bg-[#2b2b2b] shadow-2xl shadow-black/30 ring-1 ring-white/[0.06]"
         >
           <!-- Title bar -->
-          <div class="relative flex items-center border-b border-black/40 px-4 py-3 md:px-5">
+          <div class="portfolio-editor-bar relative flex items-center border-b border-black/40 px-4 py-3 md:px-5">
             <div class="flex shrink-0 items-center gap-2">
               <span class="h-3 w-3 shrink-0 rounded-full bg-[#ff5f56]" aria-hidden="true"></span>
               <span class="h-3 w-3 shrink-0 rounded-full bg-[#ffbd2e]" aria-hidden="true"></span>
               <span class="h-3 w-3 shrink-0 rounded-full bg-[#27c93f]" aria-hidden="true"></span>
             </div>
-            <p class="pointer-events-none absolute left-1/2 top-1/2 -translate-x-1/2 -translate-y-1/2 font-serif text-[15px] font-medium tracking-[0.12em] text-white/55 md:text-base">
+            <p class="portfolio-editor-title pointer-events-none absolute left-1/2 top-1/2 -translate-x-1/2 -translate-y-1/2 font-serif text-[15px] font-medium tracking-[0.12em] text-white/55 md:text-base">
               JO GONG AI
             </p>
-            <div class="ml-auto shrink-0 rounded-md bg-[#3d3d3d] px-3 py-1 font-mono text-[11px] text-white/70 md:text-xs">
+            <div class="portfolio-editor-file ml-auto shrink-0 rounded-md bg-[#3d3d3d] px-3 py-1 font-mono text-[11px] text-white/70 md:text-xs">
               experience.ts
             </div>
           </div>
@@ -329,22 +355,19 @@ a.nav-disabled{pointer-events:none;cursor:not-allowed;opacity:.4;text-decoration
   <span class="text-[#e8c4a8]">motto</span><span class="text-white">:</span> <span class="text-[#ff9966]">"Boundaries are just coordinates."</span>
 <span class="text-white">&#125;;</span></code></pre>
           </div>
-          <!-- Prompt bar -->
-          <div class="flex items-center gap-3 border-t border-black/50 bg-[#252526] px-4 py-3 md:px-5 md:py-3.5">
-            <img
-              src="./assets/Home/bloub-cloud-avatar.svg"
-              class="block h-9 w-9 shrink-0"
-              width="36"
-              height="36"
-              alt="Animated bloub avatar"
-            />
-            <input
-              type="text"
-              readonly
-              class="min-w-0 flex-1 rounded-lg border border-white/10 bg-[#1e1e1e] px-3 py-2.5 font-sans text-[13px] text-white/35 outline-none placeholder:text-white/35 md:text-sm"
-              placeholder="Ask AI to modify the code or type your thoughts..."
-              aria-label="Ask AI"
-            />
+          <!-- Bloub character row -->
+          <div class="flex items-center justify-center border-t border-black/50 bg-[#252526] px-4 py-3 md:px-5 md:py-3.5">
+            <picture class="portfolio-crew">
+              <source media="(min-width: 768px)" srcset="./assets/Home/bloub-crew-wide.svg" width="468" height="60">
+              <img
+                src="./assets/Home/bloub-crew.svg?v=3"
+                width="384"
+                height="60"
+                loading="lazy"
+                decoding="async"
+                alt="Eight colorful bloub characters with focused expressions"
+              />
+            </picture>
           </div>
         </div>
       </div>
@@ -352,7 +375,7 @@ a.nav-disabled{pointer-events:none;cursor:not-allowed;opacity:.4;text-decoration
 
     <!-- 8. Client logos -->
     <section class="portfolio-clients px-6 py-20 md:px-10 md:py-24 lg:px-14">
-      <div class="mx-auto flex w-full max-w-wide flex-wrap items-center justify-center gap-x-14 gap-y-10 md:gap-x-20 md:gap-y-12">
+      <div class="client-logo-track mx-auto flex w-full max-w-wide flex-wrap items-center justify-center gap-x-14 gap-y-10 md:gap-x-20 md:gap-y-12">
         <a href="#" class="logo-client flex h-14 w-36 items-center justify-center md:h-16 md:w-40" aria-label="BI">
           <span class="logo-slot logo-slot-muted">
             <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 80 25" preserveAspectRatio="xMidYMid meet" role="img" aria-hidden="true">
@@ -400,6 +423,53 @@ a.nav-disabled{pointer-events:none;cursor:not-allowed;opacity:.4;text-decoration
         </a>
       </div>
     </section>
+
+    <style>
+      @media (max-width: 760px) and (prefers-reduced-motion: no-preference) {
+        .portfolio-clients:has(.client-logo-copy) { overflow: hidden; }
+        .client-logo-track:has(.client-logo-copy) {
+          width: max-content;
+          max-width: none;
+          margin: 0;
+          gap: 0;
+          flex-wrap: nowrap;
+          animation: client-logos-left 19s linear infinite;
+        }
+        .client-logo-track:has(.client-logo-copy) > .logo-client {
+          flex: 0 0 auto;
+          width: auto;
+          margin-inline: 12px;
+        }
+        .client-logo-track .logo-slot-sc svg { height: 3.575rem; transform: none; }
+        .client-logo-track .logo-slot-gate svg { height: 1.9rem; transform: none; }
+        .client-logo-track:hover { animation-play-state: paused; }
+        .client-logo-track:focus-within { animation: none; }
+        .portfolio-clients:focus-within { overflow-x: auto; }
+      }
+      @keyframes client-logos-left {
+        to { transform: translateX(-50%); }
+      }
+      @media (min-width: 761px), (prefers-reduced-motion: reduce) {
+        .client-logo-track .client-logo-copy { display: none; }
+      }
+    </style>
+    <script>
+      {
+        const track = document.querySelector('.client-logo-track');
+        for (const logo of Array.from(track.children)) {
+          const copy = logo.cloneNode(true);
+          copy.classList.add('client-logo-copy');
+          copy.setAttribute('aria-hidden', 'true');
+          copy.tabIndex = -1;
+          const clip = copy.querySelector('#clipGateLogo');
+          if (clip) {
+            clip.id = 'clipGateLogoCarouselCopy';
+            copy.querySelector('[clip-path]').setAttribute('clip-path', 'url(#clipGateLogoCarouselCopy)');
+          }
+          track.append(copy);
+        }
+      }
+    </script>
 
     <!-- 9. Footer -->
     <footer id="contact" class="figma-footer">

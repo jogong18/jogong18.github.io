@@ -118,7 +118,8 @@ img{display:block;max-width:100%;height:auto}
 .ramps{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:clamp(4px,.45vw,9px);margin-top:.65rem}
 .ramps span{display:grid;gap:clamp(3px,.31vw,6px)}
 .ramps i{display:block;aspect-ratio:62/25;border-radius:4px}
-.vip-grid{grid-template-columns:minmax(0,803fr) minmax(0,650fr);gap:clamp(26px,4.7vw,90px)}
+.vip-grid{grid-template-columns:minmax(0,1fr);gap:clamp(26px,3vw,56px)}
+.vip-grid > :is(figure,.copy){width:100%;max-width:803px;justify-self:center}
 .vip-grid figcaption{margin-bottom:clamp(18px,1.7vw,32px)}
 .vip-grid > .copy h3{font-size:clamp(28px,2.7vw,55px)}
 .vip-grid > .copy h4{font-size:clamp(17px,1.3vw,23px)}
@@ -151,6 +152,10 @@ img{display:block;max-width:100%;height:auto}
 .mini figure .with-home-indicator img{transform:none;margin-bottom:0}
 .with-home-indicator::after{content:"";position:absolute;left:32%;bottom:1.05%;width:36%;height:.65%;background:#101114;border-radius:999px;pointer-events:none}
 .mini figcaption{font-size:clamp(.7rem,.83vw,1rem);line-height:1.25;color:#d1d6de}
+.mini--otc figure{grid-template-rows:auto 1fr;align-items:start}
+.mini--otc figcaption{min-height:2.5em}
+.mini--otc .mini-screen{box-sizing:content-box;aspect-ratio:1125 / 2436;padding-bottom:clamp(5px,1.4vw,26px)}
+.mini--otc .mini-screen img{height:100%;object-fit:contain;object-position:top}
 @media(max-width:900px){.dashboard-grid,.research-grid,.p2p-grid,.kyc-grid{grid-template-columns:1fr}.dashboard-side{grid-template-columns:repeat(2,minmax(0,1fr))}.research-grid img,.p2p-grid img{max-width:720px}.kyc-grid .copy .caption{margin-top:1.5rem}.cases{grid-template-columns:1fr}.mini{max-width:620px;width:100%;margin-inline:auto}}
 @media(max-width:600px){.section{padding-block:56px}.intro,.subhead,.notes{grid-template-columns:1fr;gap:14px}.notes{gap:24px}.intro h1,.intro h2{font-size:clamp(2.65rem,10vw,4rem)}.fold img,.fold figcaption{width:100%}.dashboard-side{grid-template-columns:1fr}.phones:not(.two){grid-template-columns:1fr;gap:28px}.phones:not(.two) img{width:min(72%,260px);margin-inline:auto}.phones:not(.two) figcaption{text-align:center}.phones.two{gap:18px}.phones.two figcaption{font-size:.9rem}.mini{padding-inline:0}.copy h3{font-size:2.2rem}}
 
@@ -6176,10 +6181,10 @@ document.addEventListener(&#x27;keydown&#x27;, event =&gt; {
       <figure><img src="./assets/Gate/fiat2.webp" width="1125" height="2436" alt="USDT deposit address screen" loading="lazy" decoding="async"><figcaption>Deposit address</figcaption></figure>
       <figure><div class="with-home-indicator"><img src="./assets/Gate/fiat3.webp" width="750" height="1626" alt="Completed USDT deposit details" loading="lazy" decoding="async"></div><figcaption>Deposit details</figcaption></figure>
     </div></article>
-    <article class="panel"><p class="kicker">OTC V6 REFRESH</p><h3>OTC, one system</h3><p class="intro-copy">Bring platforms, themes, and trade states into one visual language.</p><div class="mini">
-      <figure><img src="./assets/Gate/otc1.webp" width="1125" height="2436" alt="OTC onboarding guide" loading="lazy" decoding="async"><figcaption>Beginner’s guide</figcaption></figure>
-      <figure><img src="./assets/Gate/otc2.webp" width="1125" height="2436" alt="OTC quote form" loading="lazy" decoding="async"><figcaption>Get a quote</figcaption></figure>
-      <figure><img src="./assets/Gate/otc3.webp" width="750" height="1624" alt="OTC Verification Center screen" loading="lazy" decoding="async"><figcaption>Verification Center</figcaption></figure>
+    <article class="panel"><p class="kicker">OTC V6 REFRESH</p><h3>OTC, one system</h3><p class="intro-copy">Bring platforms, themes, and trade states into one visual language.</p><div class="mini mini--otc">
+      <figure><div class="mini-screen"><img src="./assets/Gate/otc1.webp" width="1125" height="2436" alt="OTC onboarding guide" loading="lazy" decoding="async"></div><figcaption>Beginner’s Guide</figcaption></figure>
+      <figure><div class="mini-screen"><img src="./assets/Gate/otc2.webp" width="1125" height="2436" alt="OTC quote form" loading="lazy" decoding="async"></div><figcaption>Get a Quotation</figcaption></figure>
+      <figure><div class="mini-screen"><img src="./assets/Gate/otc3.webp" width="750" height="1624" alt="OTC Verification Center screen" loading="lazy" decoding="async"></div><figcaption>Verification Center</figcaption></figure>
     </div></article>
   </div>
 </section>

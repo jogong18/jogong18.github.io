@@ -36,12 +36,17 @@
   body:has(.case-tabs) header.atelier-header nav a[href="./bmw.html"] { color: #fff; }
 
   nav.case-tabs {
-    top: 82px;
-    right: 16px;
+    top: auto;
+    right: auto;
+    bottom: calc(12px + env(safe-area-inset-bottom, 0px));
+    left: 50%;
+    transform: translateX(-50%);
     padding: 3px;
     gap: 0;
+    background: rgb(24 23 23 / 88%);
   }
 
+  body:has(.case-tabs) { padding-bottom: calc(62px + env(safe-area-inset-bottom, 0px)); }
   body:has(.sc-study), body:has(#section-31) { padding-top: 84px; }
 }
 
@@ -54,6 +59,5 @@
   header.atelier-header { top: 32px; height: 60px; padding-inline: 30px; }
   header.atelier-header .atelier-signature { font-size: 30px; }
   header.atelier-header nav { gap: 28px; font-size: 12px; }
-  nav.case-tabs { top: 102px; }
   body:has(.sc-study), body:has(#section-31) { padding-top: 104px; }
 }
