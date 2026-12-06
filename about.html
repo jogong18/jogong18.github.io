@@ -361,10 +361,24 @@ a.nav-disabled{pointer-events:none;cursor:not-allowed;opacity:.4;text-decoration
         });
       });
 
+      var work = document.getElementById('work');
+      var timelineText = Array.prototype.filter.call(textNodes, function (target) {
+        return work && work.contains(target);
+      });
+
+      function enter(target) {
+        target.dataset.aboutReveal = 'entering';
+        if (target === work) {
+          timelineText.forEach(function (text) {
+            text.dataset.aboutReveal = 'entering';
+          });
+        }
+      }
+
       var io = new IntersectionObserver(function (entries) {
         entries.forEach(function (entry) {
           if (!entry.isIntersecting) return;
-          entry.target.dataset.aboutReveal = 'entering';
+          enter(entry.target);
           io.unobserve(entry.target);
         });
       }, { threshold: .01, rootMargin: '0px 0px -2% 0px' });
@@ -374,8 +388,10 @@ a.nav-disabled{pointer-events:none;cursor:not-allowed;opacity:.4;text-decoration
           io.unobserve(target);
           delete target.dataset.aboutReveal;
         }, { once: true });
+        // Start all timeline text with the section, including offscreen columns.
+        if (timelineText.includes(target)) return;
         if (target.getBoundingClientRect().top < window.innerHeight) {
-          target.dataset.aboutReveal = 'entering';
+          enter(target);
         } else {
           io.observe(target);
           target.dataset.aboutReveal = 'pending';
