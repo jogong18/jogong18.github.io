@@ -35,18 +35,8 @@
   header.atelier-header nav a.nav-disabled { opacity: .4; }
   body:has(.case-tabs) header.atelier-header nav a[href="./bmw.html"] { color: #fff; }
 
-  nav.case-tabs {
-    top: auto;
-    right: auto;
-    bottom: calc(12px + env(safe-area-inset-bottom, 0px));
-    left: 50%;
-    transform: translateX(-50%);
-    padding: 3px;
-    gap: 0;
-    background: rgb(24 23 23 / 88%);
-  }
+  nav.case-tabs { padding: 3px; gap: 0; }
 
-  body:has(.case-tabs) { padding-bottom: calc(62px + env(safe-area-inset-bottom, 0px)); }
   body:has(.sc-study), body:has(#section-31) { padding-top: 84px; }
 }
 
@@ -61,3 +51,15 @@
   header.atelier-header nav { gap: 28px; font-size: 12px; }
   body:has(.sc-study), body:has(#section-31) { padding-top: 104px; }
 }
+
+/* Keep case navigation in reach at the bottom on all viewport sizes. */
+nav.case-tabs {
+  top: auto;
+  right: auto;
+  bottom: calc(12px + env(safe-area-inset-bottom, 0px));
+  left: 50%;
+  transform: translateX(-50%);
+  background: rgb(24 23 23 / 88%);
+}
+
+body:has(.case-tabs) { padding-bottom: calc(62px + env(safe-area-inset-bottom, 0px)); }
