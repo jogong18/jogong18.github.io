@@ -97,6 +97,24 @@ img{display:block;max-width:100%;height:auto}
 .phones.two{grid-template-columns:repeat(2,minmax(0,1fr));max-width:930px;gap:clamp(30px,8vw,150px)}
 .phones figure{display:grid;grid-template-rows:auto auto;align-content:start;align-items:start;gap:clamp(18px,1.85vw,36px);min-width:0}
 .phones img{width:min(100%,330px);align-self:start}
+.phones .gate-ai-ask-phone{
+  position:relative;width:min(100%,330px);aspect-ratio:1233 / 2544;
+  align-self:start;justify-self:center;background:url("./assets/Gate/ask.webp") center / 100% 100% no-repeat
+}
+.phones .gate-ai-ask-phone > .gate-ai-ask-display{
+  position:absolute;inset:2.2% 4.5% 2.4%;width:91%;height:95.4%;margin:0;
+  object-fit:fill;border-radius:9% / 4.2%
+}
+.gate-ai-ask-phone::after{
+  content:"";position:absolute;top:2.2%;left:31%;width:38%;height:3.2%;
+  background:#080a0b;border-radius:0 0 9% 9%;pointer-events:none
+}
+.phones .gate-ai-ask-phone + figcaption{width:min(100%,330px);justify-self:center}
+@media(max-width:600px){
+  .phones:not(.two) .gate-ai-ask-phone,
+  .phones .gate-ai-ask-phone + figcaption{width:min(72%,260px);margin-inline:auto}
+}
+
 .phones figcaption{color:var(--muted);font-size:clamp(.95rem,1.04vw,1.25rem)}
 .phones strong{display:block;color:var(--text);font-weight:500;margin-bottom:.65rem}
 .research-grid,.vip-grid,.p2p-grid,.dashboard-grid{display:grid;gap:var(--space);align-items:center}
@@ -118,8 +136,11 @@ img{display:block;max-width:100%;height:auto}
 .ramps{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:clamp(4px,.45vw,9px);margin-top:.65rem}
 .ramps span{display:grid;gap:clamp(3px,.31vw,6px)}
 .ramps i{display:block;aspect-ratio:62/25;border-radius:4px}
-.vip-grid{grid-template-columns:minmax(0,1fr);gap:clamp(26px,3vw,56px)}
-.vip-grid > :is(figure,.copy){width:100%;max-width:803px;justify-self:center}
+.vip-grid{grid-template-columns:minmax(0,803fr) minmax(0,650fr);gap:clamp(26px,4.7vw,90px)}
+@media(max-width:760px){
+  .vip-grid{grid-template-columns:minmax(0,1fr);gap:clamp(26px,3vw,56px)}
+  .vip-grid > :is(figure,.copy){width:100%;max-width:803px;justify-self:center}
+}
 .vip-grid figcaption{margin-bottom:clamp(18px,1.7vw,32px)}
 .vip-grid > .copy h3{font-size:clamp(28px,2.7vw,55px)}
 .vip-grid > .copy h4{font-size:clamp(17px,1.3vw,23px)}
@@ -143,19 +164,12 @@ img{display:block;max-width:100%;height:auto}
 .cases h3{font-size:clamp(1.6rem,2.08vw,2.5rem)}
 .cases .intro-copy{font-size:clamp(.95rem,1vw,1.1875rem)}
 .mini{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(8px,1.7vw,33px);padding:clamp(4px,1.25vw,24px) 7% 0;margin-top:auto}
-.mini figure{display:grid;grid-template-rows:1fr auto;gap:8px;align-items:end;text-align:center}
-.mini figure:nth-child(2) img{align-self:start}
-.mini img{width:100%;border-radius:clamp(5px,.62vw,12px);margin-bottom:0}
-.mini figure:nth-child(2){padding-bottom:0}
-.mini figure:not(:nth-child(2)) img{transform:translateY(clamp(5px,1.4vw,26px));margin-bottom:clamp(5px,1.4vw,26px)}
-.mini .with-home-indicator{position:relative;align-self:end;transform:translateY(clamp(5px,1.4vw,26px));margin-bottom:clamp(5px,1.4vw,26px)}
-.mini figure .with-home-indicator img{transform:none;margin-bottom:0}
+.mini figure{display:grid;grid-template-rows:auto 1fr;gap:8px;min-width:0;align-items:start;text-align:center}
+.mini-screen{position:relative;aspect-ratio:1125 / 2436;margin-bottom:clamp(5px,1.4vw,26px)}
+.mini figure:not(:nth-child(2)) .mini-screen{transform:translateY(clamp(5px,1.4vw,26px))}
+.mini-screen img{width:100%;height:100%;object-fit:cover;border-radius:clamp(5px,.62vw,12px)}
 .with-home-indicator::after{content:"";position:absolute;left:32%;bottom:1.05%;width:36%;height:.65%;background:#101114;border-radius:999px;pointer-events:none}
-.mini figcaption{font-size:clamp(.7rem,.83vw,1rem);line-height:1.25;color:#d1d6de}
-.mini--otc figure{grid-template-rows:auto 1fr;align-items:start}
-.mini--otc figcaption{min-height:2.5em}
-.mini--otc .mini-screen{box-sizing:content-box;aspect-ratio:1125 / 2436;padding-bottom:clamp(5px,1.4vw,26px)}
-.mini--otc .mini-screen img{height:100%;object-fit:contain;object-position:top}
+.mini figcaption{min-height:2.5em;font-size:clamp(.7rem,.83vw,1rem);line-height:1.25;color:#d1d6de}
 @media(max-width:900px){.dashboard-grid,.research-grid,.p2p-grid,.kyc-grid{grid-template-columns:1fr}.dashboard-side{grid-template-columns:repeat(2,minmax(0,1fr))}.research-grid img,.p2p-grid img{max-width:720px}.kyc-grid .copy .caption{margin-top:1.5rem}.cases{grid-template-columns:1fr}.mini{max-width:620px;width:100%;margin-inline:auto}}
 @media(max-width:600px){.section{padding-block:56px}.intro,.subhead,.notes{grid-template-columns:1fr;gap:14px}.notes{gap:24px}.intro h1,.intro h2{font-size:clamp(2.65rem,10vw,4rem)}.fold img,.fold figcaption{width:100%}.dashboard-side{grid-template-columns:1fr}.phones:not(.two){grid-template-columns:1fr;gap:28px}.phones:not(.two) img{width:min(72%,260px);margin-inline:auto}.phones:not(.two) figcaption{text-align:center}.phones.two{gap:18px}.phones.two figcaption{font-size:.9rem}.mini{padding-inline:0}.copy h3{font-size:2.2rem}}
 
@@ -255,12 +269,12 @@ img{display:block;max-width:100%;height:auto}
   <header class="intro"><h1 id="home-title">A new front door<br>to Gate.</h1><p>The redesigned homepage connects Gate’s brand with its product capabilities through clearer messaging and a stronger information hierarchy.</p></header>
   <div class="panel hero-preview">
     <div class="hero-stage" id="hero-stage">
-      <figure class="hero-card is-active" data-view="dark"><img src="./assets/Gate/gate-home-dark-67581fb458.webp" width="1818" height="1138" alt="Gate dark homepage with the Your Gateway to iWeb3 headline" decoding="async"></figure>
-      <figure class="hero-card" data-view="light"><img src="./assets/Gate/gate-home-light-573397727e.webp" width="1920" height="1200" alt="Gate light homepage with the One Gate Every Trade headline" decoding="async"></figure>
+      <figure class="hero-card" data-view="dark"><img src="./assets/Gate/gate-home-dark-67581fb458.webp" width="1818" height="1138" alt="Gate dark homepage with the Your Gateway to iWeb3 headline" decoding="async"></figure>
+      <figure class="hero-card is-active" data-view="light"><img src="./assets/Gate/gate-home-light-573397727e.webp" width="1920" height="1200" alt="Gate light homepage with the One Gate Every Trade headline" decoding="async"></figure>
     </div>
     <div class="hero-controls" role="group" aria-label="Homepage preview">
-      <button type="button" data-view="dark" aria-pressed="true" aria-controls="hero-stage">Dark</button>
-      <button type="button" data-view="light" aria-pressed="false" aria-controls="hero-stage">Light</button>
+      <button type="button" data-view="dark" aria-pressed="false" aria-controls="hero-stage">Dark</button>
+      <button type="button" data-view="light" aria-pressed="true" aria-controls="hero-stage">Light</button>
     </div>
   </div>
   <div class="notes">
@@ -6096,7 +6110,7 @@ document.addEventListener(&#x27;keydown&#x27;, event =&gt; {
   <article class="panel">
     <header class="subhead"><h3>Ask. Explore. Understand.</h3><p>Start with an open-ended question, explore structured insights, and dive into the full story.</p></header>
     <div class="phones">
-      <figure><img src="./assets/Gate/ask.webp" width="1233" height="2544" alt="Gate AI’s suggested questions and prompt composer" loading="lazy" decoding="async"><figcaption><strong>01 / ASK</strong>Make it easier to ask a question and start exploring.</figcaption></figure>
+      <figure><div class="gate-ai-ask-phone"><img class="gate-ai-ask-display" src="./assets/Gate/gate-ai-ask-trending.webp" width="1125" height="2436" alt="Gate AI Trending Questions screen" loading="lazy" decoding="async"></div><figcaption><strong>01 / ASK</strong>Make it easier to ask a question and start exploring.</figcaption></figure>
       <figure><img src="./assets/Gate/explore.webp" width="1236" height="2544" alt="Stock intelligence view for NVDA" loading="lazy" decoding="async"><figcaption><strong>02 / EXPLORE</strong>Use structured insights to understand individual stocks.</figcaption></figure>
       <figure><img src="./assets/Gate/trade.webp" width="1233" height="2544" alt="Event intelligence and stocks associated with a market development" loading="lazy" decoding="async"><figcaption><strong>03 / TRADE</strong>Turn market insights into informed trading decisions.</figcaption></figure>
     </div>
@@ -6177,11 +6191,11 @@ document.addEventListener(&#x27;keydown&#x27;, event =&gt; {
   </article>
   <div class="cases">
     <article class="panel"><p class="kicker">FIAT DEPOSIT &amp; WITHDRAWAL</p><h3>Fiat, simplified.</h3><p class="intro-copy">Unify the User experience for deposits, withdrawals, and transaction status.</p><div class="mini">
-      <figure><img src="./assets/Gate/fiat1.webp" width="1125" height="2436" alt="Network selection screen" loading="lazy" decoding="async"><figcaption>Select network</figcaption></figure>
-      <figure><img src="./assets/Gate/fiat2.webp" width="1125" height="2436" alt="USDT deposit address screen" loading="lazy" decoding="async"><figcaption>Deposit address</figcaption></figure>
-      <figure><div class="with-home-indicator"><img src="./assets/Gate/fiat3.webp" width="750" height="1626" alt="Completed USDT deposit details" loading="lazy" decoding="async"></div><figcaption>Deposit details</figcaption></figure>
+      <figure><div class="mini-screen"><img src="./assets/Gate/fiat1.webp" width="1125" height="2436" alt="Network selection screen" loading="lazy" decoding="async"></div><figcaption>Select network</figcaption></figure>
+      <figure><div class="mini-screen"><img src="./assets/Gate/fiat2.webp" width="1125" height="2436" alt="USDT deposit address screen" loading="lazy" decoding="async"></div><figcaption>Deposit address</figcaption></figure>
+      <figure><div class="mini-screen with-home-indicator"><img src="./assets/Gate/fiat3.webp" width="750" height="1626" alt="Completed USDT deposit details" loading="lazy" decoding="async"></div><figcaption>Deposit details</figcaption></figure>
     </div></article>
-    <article class="panel"><p class="kicker">OTC V6 REFRESH</p><h3>OTC, one system</h3><p class="intro-copy">Bring platforms, themes, and trade states into one visual language.</p><div class="mini mini--otc">
+    <article class="panel"><p class="kicker">OTC V6 REFRESH</p><h3>OTC, one system</h3><p class="intro-copy">Bring platforms, themes, and trade states into one visual language.</p><div class="mini">
       <figure><div class="mini-screen"><img src="./assets/Gate/otc1.webp" width="1125" height="2436" alt="OTC onboarding guide" loading="lazy" decoding="async"></div><figcaption>Beginner’s Guide</figcaption></figure>
       <figure><div class="mini-screen"><img src="./assets/Gate/otc2.webp" width="1125" height="2436" alt="OTC quote form" loading="lazy" decoding="async"></div><figcaption>Get a Quotation</figcaption></figure>
       <figure><div class="mini-screen"><img src="./assets/Gate/otc3.webp" width="750" height="1624" alt="OTC Verification Center screen" loading="lazy" decoding="async"></div><figcaption>Verification Center</figcaption></figure>
