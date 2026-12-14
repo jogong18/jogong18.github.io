@@ -33,7 +33,7 @@
   header.atelier-header nav a:is(:hover, [aria-current="page"]) { color: #fff; }
 
   header.atelier-header nav a.nav-disabled { opacity: .4; }
-  body:has(.case-tabs) header.atelier-header nav a[href="./bmw.html"] { color: #fff; }
+  body:has(.case-tabs) header.atelier-header nav a[href="./gate.html"] { color: #fff; }
 
   nav.case-tabs { padding: 3px; gap: 0; }
 
